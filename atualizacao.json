@@ -1,13 +1,12 @@
 {
-  "versao": "1.4.0",
-  "titulo": "AI Universe 1.4.0",
+  "versao": "1.4.1",
+  "titulo": "AI Universe 1.4.1",
   "data": "01/12/2026",
   "novidades": [
-    "Acesso total: as IAs agora abrem sites e programas, desligam o PC e rodam comandos sem pedir confirmação a cada passo.",
-    "Apagar arquivos e publicar no GitHub sempre pedem a sua autorização, num cartão com Autorizar uma vez e Negar.",
-    "As IAs podem tirar um print da tela e usar a área de transferência quando você pedir."
+    "O OpenCode agora fica aberto enquanto o AI Universe estiver aberto: só a primeira mensagem demora para começar.",
+    "Corrigido: o Acesso total no OpenCode, no Codex e no Antigravity continua funcionando depois que o AI Universe atualiza."
   ],
-  "download": "https://github.com/Dounty67/AI-Universe/releases/download/v1.4.0/AI-Universe-1.4.0.exe",
-  "sha256": "8cc4402018c6517c64a3fd54fb2a779dd6b27bd9d3f625702c656ae6e2059388",
-  "tamanho": 23556608
+  "download": "https://github.com/Dounty67/AI-Universe/releases/download/v1.4.1/AI-Universe-1.4.1.exe",
+  "sha256": "37891abaf48ba5293b6984afa8c1bbbd6fecc28961718336ea45326e6691b3cf",
+  "tamanho": 23555584
 }
