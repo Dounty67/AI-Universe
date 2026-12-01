@@ -36,14 +36,13 @@ Chat and work with **Claude**, **ChatGPT / Codex**, **OpenCode** and more in a s
 | | |
 |---|---|
 | 💬 **Chat & Work modes** | Just chat, or let an AI read, create and edit files in a project folder (with the permission level you choose). |
+| 🖥️ **Full access to your PC** | In *Full access*, the AI can act on your computer: open websites and programs, take a screenshot, shut down or lock the PC and run commands, without asking at every step. Deleting files and publishing (for example `git push`) always show an **Allow once / Deny** card in AI Universe first. With Claude Code this is enforced by AI Universe itself; with the other AIs it covers the tools AI Universe gives them. |
 | 🔑 **Your own accounts** | Claude, ChatGPT/Codex, OpenCode and others. Add several accounts per AI and switch automatically when a quota runs out. |
 | 🧑‍⚖️ **AI council** | Ask several AIs at once and get one combined answer. |
 | 🐙 **GitHub built in** | Sign in and continue any of your repositories, private or public, as a project. |
 | ☁️ **Cloud backup (optional)** | Back up your chats, tasks and summaries to **private repositories of your own** on GitHub, one per project, and pick up where you left off on another PC. [How it works ↓](#%EF%B8%8F-cloud-backup--sync) |
 | 🌐 **Browser for the AI** | OpenCode can open and use websites in **Firefox, Chrome, Edge or Brave**, in a window docked next to AI Universe. |
-| 📂 **Projects & live activity** | Tasks, a code editor with in-file search, and a step-by-step timeline of what the AI reads, writes and runs. Reference selected editor text directly in a chat draft. |
-| 🔍 **Independent review** | Send the original request and recorded file changes to a second AI for a read-only review. |
-| 📦 **Deliverables** | Keep copies of project files and preview text, images and PDFs. |
+| 📂 **Projects & live activity** | Tasks, a code editor and a step-by-step timeline of what the AI reads, writes and runs. |
 | 🧩 **Skills, MCPs & `.md` files** | Teach the AI your way of working and give it new powers. Everything is optional. |
 | 🔌 **Extensions showcase** | Browse plugins and MCPs in a storefront with pictures and filters, and install them in any project for OpenCode, Claude Code, Codex or Antigravity. |
 | 🎨 **Image generation** | Ask Codex (GPT) or Antigravity (Gemini) to create an image from the chat, with your own sign-in and no API key. Pick which AI does it in **Settings › Models and usage**. |
@@ -66,7 +65,8 @@ Chat and work with **Claude**, **ChatGPT / Codex**, **OpenCode** and more in a s
 
 <table>
 <tr>
-<td align="center" colspan="2"><b>🌞 Light theme</b><br><img src="docs/light-theme.png" alt="Light theme" width="70%"></td>
+<td align="center"><b>🗺️ 3D map of your project</b><br><img src="docs/map-3d.png" alt="3D map"></td>
+<td align="center"><b>🌞 Light theme</b><br><img src="docs/light-theme.png" alt="Light theme"></td>
 </tr>
 <tr>
 <td align="center"><b>🤖 Models & AI council</b><br><img src="docs/settings-models.png" alt="Models and AI council settings"></td>

@@ -1,17 +1,13 @@
 {
-  "versao": "1.3.9",
-  "titulo": "AI Universe 1.3.9",
-  "data": "28/11/2026",
+  "versao": "1.4.0",
+  "titulo": "AI Universe 1.4.0",
+  "data": "01/12/2026",
   "novidades": [
-    "Adicionada revisão com outra IA em modo leitura, com o pedido e as mudanças registradas.",
-    "Adicionado rascunho editável para continuar com outra IA, com retorno ao chat e ao modelo de origem.",
-    "Adicionada a aba Entregas com prévia de texto, imagem e PDF.",
-    "Adicionadas busca no arquivo e referência de trechos do editor no chat.",
-    "Adicionadas busca de mensagens e mensagens fixadas no painel Pedidos.",
-    "Corrigidos a sincronização de modelos do OpenCode e o tempo exibido para o último pedido.",
-    "Removidos o Mapa 3D do Trabalho e o minimapa do editor."
+    "Acesso total: as IAs agora abrem sites e programas, desligam o PC e rodam comandos sem pedir confirmação a cada passo.",
+    "Apagar arquivos e publicar no GitHub sempre pedem a sua autorização, num cartão com Autorizar uma vez e Negar.",
+    "As IAs podem tirar um print da tela e usar a área de transferência quando você pedir."
   ],
-  "download": "https://github.com/Dounty67/AI-Universe/releases/download/v1.3.9/AI-Universe-1.3.9.exe",
-  "sha256": "46dfb97adca78b1bb5c441b14dfcc8c9f91c63ef1a9cdac262c1c6519d6638f0",
-  "tamanho": 23528960
+  "download": "https://github.com/Dounty67/AI-Universe/releases/download/v1.4.0/AI-Universe-1.4.0.exe",
+  "sha256": "8cc4402018c6517c64a3fd54fb2a779dd6b27bd9d3f625702c656ae6e2059388",
+  "tamanho": 23556608
 }
