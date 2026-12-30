@@ -1,4 +1,12 @@
-[AI Universe](../README.md) / Instalação e atualização &nbsp; · &nbsp; [Guia de uso](guia.md) &nbsp; · &nbsp; [English](english.md)
+<p align="center">
+  <kbd>🇧🇷&nbsp;Português</kbd> &nbsp;
+  <a href="atualizacao-en.md"><strong>🇺🇸&nbsp;English</strong></a> &nbsp;
+  <a href="atualizacao-es.md"><strong>🇪🇸&nbsp;Español</strong></a> &nbsp;
+  <a href="atualizacao-ja.md"><strong>🇯🇵&nbsp;日本語</strong></a> &nbsp;
+  <a href="atualizacao-zh.md"><strong>🇨🇳&nbsp;简体中文</strong></a>
+</p>
+
+[AI Universe](../README.md) / Instalação e atualização &nbsp; · &nbsp; [Guia rápido](guia.md)
 
 # Instalar ou atualizar no Windows x64
 

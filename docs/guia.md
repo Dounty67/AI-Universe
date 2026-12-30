@@ -1,4 +1,12 @@
-[AI Universe](../README.md) / Guia de uso &nbsp; · &nbsp; [Atualização](atualizacao.md) &nbsp; · &nbsp; [English](english.md)
+<p align="center">
+  <kbd>🇧🇷&nbsp;Português</kbd> &nbsp;
+  <a href="guia-en.md"><strong>🇺🇸&nbsp;English</strong></a> &nbsp;
+  <a href="guia-es.md"><strong>🇪🇸&nbsp;Español</strong></a> &nbsp;
+  <a href="guia-ja.md"><strong>🇯🇵&nbsp;日本語</strong></a> &nbsp;
+  <a href="guia-zh.md"><strong>🇨🇳&nbsp;简体中文</strong></a>
+</p>
+
+[AI Universe](../README.md) / Guia rápido &nbsp; · &nbsp; [Instalação e atualização](atualizacao.md)
 
 # Do primeiro pedido à revisão
 
@@ -7,6 +15,8 @@
 Pressione `Ctrl+,` e abra **Geral → Idioma**. Em **Automático**, o AI Universe segue o idioma de exibição do Windows ao iniciar. Se o idioma estiver fora da lista, a interface abre em inglês.
 
 Escolha **Português (Brasil)**, **English** (inglês), **Español** (espanhol), **日本語** (japonês) ou **简体中文** (chinês simplificado). A mudança é imediata e fica salva no perfil. As mensagens antigas e os nomes dos arquivos permanecem como estão.
+
+[![Configurações → Geral → Idioma](v2/idioma-pt.png)](v2/idioma-pt.png)
 
 ## Escolha como trabalhar
 

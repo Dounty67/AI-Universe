@@ -1,52 +1,126 @@
 <div align="center">
   <img src="v2/universo.png" alt="AI Universe" width="100%">
+</div>
+
+<p align="center">
+  <strong>🌐 AI Universe is available in 5 languages</strong><br>
+  <a href="../README.md"><strong>🇧🇷&nbsp;Português</strong></a> &nbsp;
+  <kbd>🇺🇸&nbsp;English</kbd> &nbsp;
+  <a href="es.md"><strong>🇪🇸&nbsp;Español</strong></a> &nbsp;
+  <a href="ja.md"><strong>🇯🇵&nbsp;日本語</strong></a> &nbsp;
+  <a href="zh.md"><strong>🇨🇳&nbsp;简体中文</strong></a>
+</p>
+
+<div align="center">
   <h3>Your AI tools and projects in one window</h3>
   <p>Resume a <strong>Codex</strong> or <strong>Claude Code</strong> conversation, switch models and review changes file by file.</p>
   <p>
-    <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=Version&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="Current version"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=Version&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="Version 2.0.1"></a>
+    <a href="atualizacao-en.md"><img src="https://img.shields.io/badge/Interface-100%25%20Rust-ff91ba?style=for-the-badge&amp;logo=rust&amp;logoColor=ffffff&amp;labelColor=2c213c" height="28" alt="Interface 100% Rust"></a>
     <a href="https://github.com/Dounty67/AI-Universe/releases"><img src="https://img.shields.io/github/downloads/Dounty67/AI-Universe/total?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff&amp;labelColor=2c213c&amp;color=ffae66&amp;label=Downloads&amp;cacheSeconds=300" height="28" alt="Total downloads across all files and releases"></a>
   </p>
-  <p><a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-Setup-2.0.1.exe"><strong>Download the Windows x64 installer</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-2.0.1.exe">Standalone EXE</a> &nbsp; · &nbsp; <a href="../README.md">Português</a></p>
+  <p>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-Setup-2.0.1.exe"><img src="v2/instalar-en.svg" height="46" alt="Download installer"></a>
+    &nbsp;
+    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-2.0.1.exe"><img src="v2/avulso-en.svg" height="46" alt="Standalone EXE"></a>
+    <br>
+    <sub>Windows x64 &nbsp; · &nbsp; 22.1 MiB installer &nbsp; · &nbsp; Free for personal and internal use</sub>
+  </p>
 </div>
 
-> [!IMPORTANT]
-> **Upgrading from 1.x?** The Rust edition starts with a separate profile. Close the old app and back up `%LOCALAPPDATA%\AI-Universe-Dados` before upgrading. Your existing files stay on disk. Version 2.0.1 does not automatically migrate 1.x chats, settings, logins or GitHub backups.
+<p align="center">
+  <a href="guia-en.md"><strong>Quick start</strong></a> &nbsp; · &nbsp;
+  <a href="atualizacao-en.md"><strong>Installation and updates</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><strong>Release notes</strong></a>
+</p>
 
 ## ✨ What's new in 2.0.1
 
-- **Automatic sync.** Press `Ctrl+U` to resume local Codex and Claude Code sessions. New messages appear automatically. Chats saved only on the ChatGPT or Claude website aren't included.
-- **Switch providers.** Keep working in the original session, or make a separate copy with recent context to try OpenCode or a local model.
-- **A 36% smaller installer.** The installer and chat interface are written entirely in Rust. The installer download went from 34.4 to 22.1 MiB.
-- **Five languages.** The app follows your Windows display language and defaults to English if it is unsupported. Open **Settings → General → Language** to switch to Brazilian Portuguese, English, Spanish, Japanese or Simplified Chinese.
+**🔄 Automatic sync with Codex and Claude Code**<br>
+Press `Ctrl+U` to find conversations saved on this PC by **ChatGPT through Codex** and **Claude Code**. New messages show up in **Synced** without another import.
 
-![Chat, file review, skills and appearance settings in a sample project](v2/demonstracao.gif)
+**🦊 Two ways to continue a conversation**<br>
+Reply in the original session or start a copy with recent context. In the copy, try another provider through **OpenCode** or switch to a **local model**. Your original conversation stays intact.
 
-## Get started
+**⚡ Interface and installer written entirely in Rust**<br>
+The installer is **36% smaller** than in version 1.4.1. The download went from **34.4 to 22.1 MiB**. You can launch the app without installing Python, Node.js or Electron.
 
-1. Run the installer under your Windows account or use the standalone executable. Both use `%LOCALAPPDATA%\AI-Universe-Rust` for local data. Moving the EXE alone does not transfer conversations.
-2. Sign in to a supported provider or download a local model in Settings. Press **Ctrl+M** to select a model. External providers may require their own software, subscription or credits.
-3. To explore files, choose an agent with read access to the project. Press **Ctrl+O** to select a folder, then **Ctrl+N** for a new chat. Ask where the project starts. Press **Ctrl+L** to inspect sources, subagents and changes for this chat. The built-in local model accepts text only, so paste a snippet when using it.
-4. Press **Ctrl+U** to find local Codex or Claude Code sessions. Continue in the original client with its account, or create a separate copy and choose the context to send to the new model. Avoid sending simultaneous requests to the same original session.
+**🌐 Five interface languages**<br>
+AI Universe follows your Windows display language. In **[Settings → General → Language](guia-en.md#choose-a-language)**, choose **Português (Brasil)**, **English**, **Español**, **日本語** or **简体中文**.
 
-## Work with your project
+> [!IMPORTANT]
+> **Upgrading from 1.x?** The Rust edition starts with a separate profile. Your older conversations stay on this PC and don't migrate automatically. [See what to back up before upgrading](atualizacao-en.md#upgrading-from-1x).
 
-- Open **Skills** to inspect instructions and requirements. Installed skills are available across compatible chats. Disable them in the library. Type `/` in the composer for commands and skills.
-- Review changed lines before restoring files. A review can include edits made by other programs while the agent was running. Keep version control and independent backups.
-- Full access lets an agent run commands, use the network and change or delete files outside the project. Use it only in trusted chats. The choice persists when you reopen the same chat in the same context. Switch to a more restrictive mode to revoke it.
-- Your selected provider can receive prompts, attached files, tool results and shared context. Review them before sending. Export a chat as Markdown for reading or JSON for importing into AI Universe. Back up attachments and projects separately.
+[![A conversation, file review, the Workshop and appearance settings in AI Universe](v2/demonstracao.gif)](guia-en.md)
 
-## Updates and troubleshooting
+<p align="center"><sub>From the first request to a review in the Atlas sample project. Click the demo to open the guide.</sub></p>
 
-The chat interface and installer are native Rust applications. The optional embedded browser uses WebView2. The main chat does not require Python, Node.js or Electron to launch.
+## 🔎 Explore AI Universe
 
-The installer download shrank from 34.4 MiB in 1.4.1 to **22.1 MiB** in 2.0.1. The standalone executable grew from 22.5 to 27.1 MiB.
+| 💬 **Conversations and subagents** | 🧑‍💻 **Review by file** |
+| :--- | :--- |
+| [![Project conversation and subagents](v2/conversa.png)](v2/conversa.png) | [![Changes shown line by line](v2/revisao.png)](v2/revisao.png) |
+| Press `Ctrl+L` to open **Summary**. See which agents are working in this chat and click a name to read the result. | Pick a file to see which lines changed. Review additions and deletions before moving on. |
+| **🧩 Skills Workshop** | **🌗 Appearance** |
+| [![Skills library](v2/skills.png)](v2/skills.png) | [![Theme and interface preferences](v2/aparencia.png)](v2/aparencia.png) |
+| Install a skill once and use it across compatible chats. Type `/` to call a skill or turn it off under **Enabled**. | Pick a theme, adjust colors and text size, and control interface animations. |
 
-With automatic checks enabled, the app looks for updates shortly after launch and then every six hours. Official 1.4.1 installations use their existing update prompt. To read an older chat, run the [1.4.1 executable](https://github.com/Dounty67/AI-Universe/releases/download/v1.4.1/AI-Universe-1.4.1.exe) from a separate folder and postpone the upgrade.
+<p align="center"><sub>Screenshots show the app in Portuguese with sample data. Click any image to enlarge it.</sub></p>
 
-Click the **sparkle icon** next to the accounts button to see what changed in the installed version, even offline. The Rust edition shows an automatic notice only when a newer version is available, at most once per 24 hours. Check **Settings → Updates** to download a release at any time. Save your work and end running tasks before restarting. The updater checks a signed manifest, file size and SHA-256. You can compare manual downloads with the [published checksums](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/SHA256SUMS.txt).
+## 🚀 Try it on a project
 
-By default, closing the window keeps the app running in the system tray. Click the fox icon or launch the shortcut to return. Use **Ctrl+Q** to exit completely.
+1. **Choose an agent** with `Ctrl+M`. To explore a folder, use an agent with permission to read files, such as OpenCode configured for your project.
+2. **Open a folder** with `Ctrl+O` and start a new chat with `Ctrl+N`. Try asking the agent to look around.
 
-[Release notes](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1) · [Report a problem](https://github.com/Dounty67/AI-Universe/issues) · [License](../LICENSE) · [Third-party notices](AVISOS.txt)
+   > Where should I start reading this project? Show me the most important files and suggest a simple test. Leave the files unchanged.
 
-© 2026 Dounty67. All rights reserved. The official binaries are free for personal or internal use. Screenshots show the application with simulated project and account data.
+3. **Check the sources** in **Summary**. Open the files the agent mentions to follow along. Before allowing edits, [review the access levels](guia-en.md#data-and-permissions).
+
+**Prefer to try a text sample?** Download a model in **Settings → Local AI** and paste a snippet into the chat. The built-in model accepts text only and works offline after download.
+
+## 💡 Frequently asked questions
+
+<details>
+<summary><strong>Which conversations appear in Synced?</strong></summary>
+
+Automatic discovery is on by default. It reads local Codex and Claude Code histories. Chats saved only on the ChatGPT or Claude website won't appear. To reply in an original session, sign in through the corresponding client. [Choose where to continue](guia-en.md#resume-a-conversation).
+
+</details>
+
+<details>
+<summary><strong>Can I type another message while the AI is working?</strong></summary>
+
+Yes. In **Settings → General → While the AI is responding**, choose whether the next message waits in a queue or redirects the task. You can edit or discard a queued message. Persistent mode redirects immediately. [Learn how the queue works](guia-en.md#manage-context-and-queued-messages).
+
+</details>
+
+<details>
+<summary><strong>Is the app free? Where can I see my usage limits?</strong></summary>
+
+AI Universe is free for personal or internal use. Providers may charge for usage or require a subscription. In **Profile and usage**, select an account and workspace to see the limits and reset dates the provider reports. You can also use a compatible local model.
+
+</details>
+
+<details>
+<summary><strong>Which file should I download? How do I get updates?</strong></summary>
+
+Use the installer to create shortcuts or open the standalone EXE. Both run on Windows x64. The embedded browser loads WebView2 on demand.
+
+| Download | [1.4.1](https://github.com/Dounty67/AI-Universe/releases/tag/v1.4.1) | [2.0.1](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1) |
+| --- | ---: | ---: |
+| Installer | 34.4 MiB | **22.1 MiB** |
+| Standalone EXE | 22.5 MiB | 27.1 MiB |
+
+Click the **sparkle icon** next to **Accounts & sign-in** for release highlights. With automatic checks enabled, the Rust edition shows a notification only when a newer version is available, at most once every 24 hours. [Installation and updates](atualizacao-en.md).
+
+[![Installer preview](v2/instalador.png)](atualizacao-en.md)
+
+</details>
+
+---
+
+<div align="center">
+  <img src="v2/icone.png" width="54" alt="">
+  <p><a href="https://github.com/Dounty67/AI-Universe/issues"><strong>Report an issue</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/SHA256SUMS.txt">Verify downloads</a> &nbsp; · &nbsp; <a href="../LICENSE">License</a> &nbsp; · &nbsp; <a href="AVISOS.txt">Third-party notices</a></p>
+  <sub>© 2026 Dounty67. All rights reserved.</sub>
+</div>

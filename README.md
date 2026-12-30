@@ -1,16 +1,28 @@
 <div align="center">
   <img src="docs/v2/universo.png" alt="AI Universe" width="100%">
+</div>
+
+<p align="center">
+  <strong>🌐 AI Universe disponível em 5 idiomas</strong><br>
+  <kbd>🇧🇷&nbsp;Português</kbd> &nbsp;
+  <a href="docs/english.md"><strong>🇺🇸&nbsp;English</strong></a> &nbsp;
+  <a href="docs/es.md"><strong>🇪🇸&nbsp;Español</strong></a> &nbsp;
+  <a href="docs/ja.md"><strong>🇯🇵&nbsp;日本語</strong></a> &nbsp;
+  <a href="docs/zh.md"><strong>🇨🇳&nbsp;简体中文</strong></a>
+</p>
+
+<div align="center">
   <h3>Suas IAs e seus projetos em uma só janela</h3>
   <p>Retome uma conversa do <strong>Codex</strong> ou do <strong>Claude Code</strong>, troque de IA e revise as mudanças arquivo por arquivo.</p>
   <p>
-    <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=Vers%C3%A3o&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="Versão atual"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=Vers%C3%A3o&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="Versão 2.0.1"></a>
     <a href="docs/atualizacao.md"><img src="https://img.shields.io/badge/Interface-100%25%20Rust-ff91ba?style=for-the-badge&amp;logo=rust&amp;logoColor=ffffff&amp;labelColor=2c213c" height="28" alt="Interface 100% Rust"></a>
     <a href="https://github.com/Dounty67/AI-Universe/releases"><img src="https://img.shields.io/github/downloads/Dounty67/AI-Universe/total?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff&amp;labelColor=2c213c&amp;color=ffae66&amp;label=Downloads&amp;cacheSeconds=300" height="28" alt="Downloads de todos os arquivos e versões"></a>
   </p>
   <p>
     <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-Setup-2.0.1.exe"><img src="docs/v2/instalar.svg" height="46" alt="Baixar instalador"></a>
     &nbsp;
-    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-2.0.1.exe"><img src="docs/v2/avulso.svg" height="46" alt="Baixar EXE avulso"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-2.0.1.exe"><img src="docs/v2/avulso.svg" height="46" alt="EXE avulso"></a>
     <br>
     <sub>Windows x64 &nbsp; · &nbsp; Instalador de 22,1 MiB &nbsp; · &nbsp; Uso pessoal e interno gratuito</sub>
   </p>
@@ -18,9 +30,8 @@
 
 <p align="center">
   <a href="docs/guia.md"><strong>Guia rápido</strong></a> &nbsp; · &nbsp;
-  <a href="docs/atualizacao.md"><strong>Como atualizar</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><strong>Notas da versão</strong></a> &nbsp; · &nbsp;
-  <a href="docs/english.md"><strong>English</strong></a>
+  <a href="docs/atualizacao.md"><strong>Instalação e atualização</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><strong>Notas da versão</strong></a>
 </p>
 
 ## ✨ O que mudou na versão 2.0.1
@@ -35,7 +46,7 @@ Responda na sessão original ou crie uma cópia com o contexto recente. Na cópi
 O instalador ficou **36% menor** que o da versão 1.4.1. O download passou de **34,4 para 22,1 MiB**. Você pode abrir o app sem instalar Python, Node.js ou Electron.
 
 **🌐 Cinco idiomas**<br>
-O AI Universe acompanha o idioma do Windows. Em **Configurações → Geral → Idioma**, escolha **Português (Brasil)**, **English**, **Español**, **日本語** ou **简体中文**.
+O AI Universe acompanha o idioma do Windows. Em **[Configurações → Geral → Idioma](docs/guia.md#escolha-o-idioma)**, escolha **Português (Brasil)**, **English**, **Español**, **日本語** ou **简体中文**.
 
 > [!IMPORTANT]
 > **Já usa a versão 1.x?** A edição Rust começa com um perfil separado. Seus chats antigos ficam no PC, sem migração automática. [Veja o que guardar antes de atualizar](docs/atualizacao.md#venho-da-versão-1x).

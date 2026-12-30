@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 254 46" width="254" height="46" role="img" aria-label="Descargar instalador">
+  <defs>
+    <linearGradient id="sunrise" x1="0" y1="0" x2="1" y2=".3">
+      <stop stop-color="#ffcd78"/>
+      <stop offset=".5" stop-color="#ffa36a"/>
+      <stop offset="1" stop-color="#ff89ac"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="253" height="45" rx="14" fill="url(#sunrise)" stroke="#ffc08c"/>
+  <path d="M28 13v13m-5-5 5 5 5-5M19 27v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#291327" fill="none"/>
+  <text x="129" y="29" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#291327">Descargar instalador</text>
+  <path d="M228 10c0 6 1 8 7 9-6 1-7 3-7 9-1-6-2-8-8-9 6-1 7-3 8-9zm-10 15c0 3 1 5 4 5-3 0-4 2-4 5 0-3-1-5-4-5 3 0 4-2 4-5z" fill="#73193d"/>
+</svg>
