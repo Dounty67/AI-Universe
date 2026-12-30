@@ -1,12 +1,17 @@
 {
-  "versao": "1.4.1",
-  "titulo": "AI Universe 1.4.1",
-  "data": "01/12/2026",
+  "versao": "2.0.1",
+  "titulo": "AI Universe 2.0.1",
+  "data": "30/12/2026",
   "novidades": [
-    "O OpenCode agora fica aberto enquanto o AI Universe estiver aberto: só a primeira mensagem demora para começar.",
-    "Corrigido: o Acesso total no OpenCode, no Codex e no Antigravity continua funcionando depois que o AI Universe atualiza."
+    "A edição Rust usa outro perfil. Guarde uma cópia da pasta AI-Universe-Dados antes de atualizar. As conversas da 1.x permanecem no PC, sem migração automática.",
+    "Interface e instalador nativos em Rust, com novo ícone e Workshop de skills.",
+    "Retome conversas locais do Codex e Claude Code, acompanhe os subagentes e revise os arquivos de cada chat.",
+    "Acesso total permanece na conversa autorizada após reiniciar. Corrigida a tela preta ao voltar da bandeja.",
+    "Veja as novidades pelo ícone de brilho na lateral. O aviso de atualização só aparece quando há uma nova versão e no máximo uma vez a cada 24 horas."
   ],
-  "download": "https://github.com/Dounty67/AI-Universe/releases/download/v1.4.1/AI-Universe-1.4.1.exe",
-  "sha256": "37891abaf48ba5293b6984afa8c1bbbd6fecc28961718336ea45326e6691b3cf",
-  "tamanho": 23555584
+  "download": "https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-2.0.1.exe",
+  "sha256": "453dce10d8724713b7b19aba690c6d1b247159bc77a2e74f94af01cab3983816",
+  "tamanho": 28381184,
+  "edicao": "rust-windows-x64",
+  "assinatura": "E9D4EB4A32305C93EBA6F5AD3802C199AF7347F8F10A2907A4775671371F37D6B52DCE5B66471B353410E31C696B1633CD39AA9409D29A9C985D1CA51219F909"
 }
