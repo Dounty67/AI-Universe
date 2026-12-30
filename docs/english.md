@@ -1,12 +1,22 @@
 <div align="center">
-  <img src="v2/icone.png" alt="" width="80">
-  <h1>AI Universe for Windows</h1>
-  <p>Switch models, pick up local sessions and review project changes in one desktop app.</p>
+  <img src="v2/universo.png" alt="AI Universe" width="100%">
+  <h3>Your AI tools and projects in one window</h3>
+  <p>Resume a <strong>Codex</strong> or <strong>Claude Code</strong> conversation, switch models and review changes file by file.</p>
+  <p>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=Version&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="Current version"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases"><img src="https://img.shields.io/github/downloads/Dounty67/AI-Universe/total?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff&amp;labelColor=2c213c&amp;color=ffae66&amp;label=Downloads&amp;cacheSeconds=300" height="28" alt="Total downloads across all files and releases"></a>
+  </p>
   <p><a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-Setup-2.0.1.exe"><strong>Download the Windows x64 installer</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-2.0.1.exe">Standalone EXE</a> &nbsp; · &nbsp; <a href="../README.md">Português</a></p>
 </div>
 
 > [!IMPORTANT]
 > **Upgrading from 1.x?** The Rust edition starts with a separate profile. Close the old app and back up `%LOCALAPPDATA%\AI-Universe-Dados` before upgrading. Your existing files stay on disk. Version 2.0.1 does not automatically migrate 1.x chats, settings, logins or GitHub backups.
+
+## ✨ What's new in 2.0.1
+
+- **Automatic sync.** Press `Ctrl+U` to resume local Codex and Claude Code sessions. New messages appear automatically. Chats saved only on the ChatGPT or Claude website aren't included.
+- **Switch providers.** Keep working in the original session, or make a separate copy with recent context to try OpenCode or a local model.
+- **A 36% smaller installer.** The installer and chat interface are written entirely in Rust. The installer download went from 34.4 to 22.1 MiB.
 
 ![Chat, file review, skills and appearance settings in a sample project](v2/demonstracao.gif)
 
@@ -14,7 +24,7 @@
 
 1. Run the installer under your Windows account or use the standalone executable. Both use `%LOCALAPPDATA%\AI-Universe-Rust` for local data. Moving the EXE alone does not transfer conversations.
 2. Sign in to a supported provider or download a local model in Settings. Press **Ctrl+M** to select a model. External providers may require their own software, subscription or credits.
-3. Press **Ctrl+O** to select a project, then **Ctrl+N** for a new chat. Start with a read-only question about the project. Press **Ctrl+L** to inspect sources, subagents and changes for this chat.
+3. To explore files, choose an agent with read access to the project. Press **Ctrl+O** to select a folder, then **Ctrl+N** for a new chat. Ask where the project starts. Press **Ctrl+L** to inspect sources, subagents and changes for this chat. The built-in local model accepts text only, so paste a snippet when using it.
 4. Press **Ctrl+U** to find local Codex or Claude Code sessions. Continue in the original client with its account, or create a separate copy and choose the context to send to the new model. Avoid sending simultaneous requests to the same original session.
 
 ## Work with your project

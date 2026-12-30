@@ -1,62 +1,112 @@
 <div align="center">
-  <img src="docs/v2/icone.png" width="92" alt="">
-  <h1>AI Universe</h1>
-  <p>Converse com várias IAs, retome projetos e revise o que mudou em um só lugar.</p>
-  <p><strong>2.0.1</strong> &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; Rust + egui</p>
+  <img src="docs/v2/universo.png" alt="AI Universe" width="100%">
+  <h3>Suas IAs e seus projetos em uma só janela</h3>
+  <p>Retome uma conversa do <strong>Codex</strong> ou do <strong>Claude Code</strong>, troque de IA e revise as mudanças arquivo por arquivo.</p>
   <p>
-    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-Setup-2.0.1.exe"><strong>Baixar instalador para Windows</strong></a>
-    &nbsp; · &nbsp; <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-2.0.1.exe">Executável avulso</a>
-    &nbsp; · &nbsp; <a href="docs/english.md">English</a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=Vers%C3%A3o&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="Versão atual"></a>
+    <a href="docs/atualizacao.md"><img src="https://img.shields.io/badge/Interface-100%25%20Rust-ff91ba?style=for-the-badge&amp;logo=rust&amp;logoColor=ffffff&amp;labelColor=2c213c" height="28" alt="Interface 100% Rust"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases"><img src="https://img.shields.io/github/downloads/Dounty67/AI-Universe/total?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff&amp;labelColor=2c213c&amp;color=ffae66&amp;label=Downloads&amp;cacheSeconds=300" height="28" alt="Downloads de todos os arquivos e versões"></a>
+  </p>
+  <p>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-Setup-2.0.1.exe"><img src="docs/v2/instalar.svg" height="46" alt="Baixar instalador"></a>
+    &nbsp;
+    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-2.0.1.exe"><img src="docs/v2/avulso.svg" height="46" alt="Baixar EXE avulso"></a>
+    <br>
+    <sub>Windows x64 &nbsp; · &nbsp; Instalador de 22,1 MiB &nbsp; · &nbsp; Uso pessoal e interno gratuito</sub>
   </p>
 </div>
 
+<p align="center">
+  <a href="docs/guia.md"><strong>Guia rápido</strong></a> &nbsp; · &nbsp;
+  <a href="docs/atualizacao.md"><strong>Como atualizar</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><strong>Notas da versão</strong></a> &nbsp; · &nbsp;
+  <a href="docs/english.md"><strong>English</strong></a>
+</p>
+
+## ✨ O que mudou na versão 2.0.1
+
+**🔄 Sincronização automática com Codex e Claude Code**<br>
+Pressione `Ctrl+U` para encontrar as conversas do **ChatGPT via Codex** e do **Claude Code** salvas neste PC. As novas mensagens aparecem em **Sincronizadas** sem precisar importar o histórico de novo.
+
+**🦊 Uma conversa, duas formas de continuar**<br>
+Responda na sessão original ou crie uma cópia com o contexto recente. Na cópia, experimente outro provedor pelo **OpenCode** ou escolha um **modelo local**. A conversa original fica intacta.
+
+**⚡ Interface e instalador 100% em Rust**<br>
+O instalador ficou **36% menor** que o da versão 1.4.1. O download passou de **34,4 para 22,1 MiB**. Você pode abrir o app sem instalar Python, Node.js ou Electron.
+
 > [!IMPORTANT]
-> **Já usa a versão 1.x?** A edição Rust começa com um perfil separado. Suas conversas antigas permanecem no computador. [Veja o que guardar antes de atualizar](docs/atualizacao.md#venho-da-versão-1x).
+> **Já usa a versão 1.x?** A edição Rust começa com um perfil separado. Seus chats antigos ficam no PC, sem migração automática. [Veja o que guardar antes de atualizar](docs/atualizacao.md#venho-da-versão-1x).
 
-[![Demonstração do AI Universe passando pelo chat, pela revisão de alterações, pelo Workshop e pela aparência](docs/v2/demonstracao.gif)](docs/guia.md)
+[![O AI Universe em ação, do chat à revisão dos arquivos, ao Workshop e aos temas](docs/v2/demonstracao.gif)](docs/guia.md)
 
-**[Primeiros passos](docs/guia.md)** · **[Instalação e atualização](docs/atualizacao.md)** · **[Notas da versão](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1)** · **[Relatar um problema](https://github.com/Dounty67/AI-Universe/issues)**
+<p align="center"><sub>Do pedido à revisão no projeto de exemplo Atlas. Clique na demonstração para abrir o guia.</sub></p>
 
-## Comece por uma conversa
+## 🔎 Explore o AI Universe
 
-1. **Escolha a IA** com `Ctrl+M`. Conecte uma conta em **Contas e login** ou baixe um modelo em **Configurações → IA local**.
-2. **Abra a pasta** do projeto com `Ctrl+O`. Para experimentar em modo de leitura, peça uma explicação sobre a estrutura do projeto.
-3. **Abra o Resumo** com `Ctrl+L` para ver as fontes, os subagentes desta conversa e os arquivos alterados. Clique em um arquivo para conferir o que mudou.
-
-| Quero… | Onde encontro |
-| --- | --- |
-| Continuar um chat do Codex ou do Claude Code | **Sincronizadas** · `Ctrl+U` |
-| Usar outra IA sem alterar a conversa original | **Escolher destino → Cópia no AI Universe** |
-| Ensinar um fluxo de trabalho à IA | **Skills → Workshop** |
-| Controlar o tamanho do histórico enviado | Digite `/contexto` no chat |
-| Consultar contas, créditos e cotas informadas pelo provedor | **Perfil e uso** |
-| Ver o que mudou nesta versão | [Ícone de brilho ao lado de **Contas e login**](docs/v2/novidades.png) |
-
-## Veja o projeto por dentro
-
-| [![Conversa e resumo do trabalho](docs/v2/conversa.png)](docs/v2/conversa.png) | [![Revisão de arquivos e diferenças](docs/v2/revisao.png)](docs/v2/revisao.png) |
+| 💬 **Conversas e subagentes** | 🧑‍💻 **Revisão por arquivo** |
 | :--- | :--- |
-| **Conversa** · Acompanhe as tarefas de cada chat. | **Revisão** · Compare alterações por arquivo e por linha. |
-| [![Workshop de skills](docs/v2/skills.png)](docs/v2/skills.png) | [![Preferências de aparência](docs/v2/aparencia.png)](docs/v2/aparencia.png) |
-| **Skills** · Instale uma vez e gerencie na biblioteca. | **Aparência** · Ajuste o tema e a leitura da interface. |
+| [![Conversa e subagentes do projeto](docs/v2/conversa.png)](docs/v2/conversa.png) | [![Comparação das linhas alteradas](docs/v2/revisao.png)](docs/v2/revisao.png) |
+| Abra o **Resumo** com `Ctrl+L`. Veja quem está trabalhando neste chat e clique em um agente para ler o resultado. | Confira as linhas adicionadas e removidas. Selecione um arquivo para entender a mudança antes de continuar. |
+| **🧩 Workshop de skills** | **🌗 Aparência** |
+| [![Biblioteca de skills](docs/v2/skills.png)](docs/v2/skills.png) | [![Cores e preferências da interface](docs/v2/aparencia.png)](docs/v2/aparencia.png) |
+| Instale uma vez e use nos chats compatíveis. Digite `/` para chamar uma skill ou desative-a em **Ativas**. | Escolha seu tema e ajuste as cores, o tamanho do texto e o movimento da interface. |
 
-*Telas reais do aplicativo com projeto, conversa e conta de demonstração. Clique para ampliar.*
+<p align="center"><sub>Capturas do aplicativo com dados de exemplo. Clique em uma imagem para ampliar.</sub></p>
 
-## Uma interface nativa para Windows
+## 🚀 Experimente no seu projeto
 
-A interface principal do chat é **100% Rust**, desenhada com egui. O instalador também é nativo. Você pode abrir o chat sem instalar Python, Node.js ou Electron. O navegador integrado usa o WebView2 do Windows sob demanda. Modelos locais são downloads opcionais.
+1. **Escolha um agente** com `Ctrl+M`. Para explorar uma pasta, use um agente que possa ler arquivos, como o **OpenCode** configurado para o projeto.
+2. **Abra a pasta** com `Ctrl+O` e crie uma conversa com `Ctrl+N`. Experimente pedir ao agente que leia o projeto.
 
-O download do **instalador ficou 36% menor**. Compare os arquivos publicados para Windows x64.
+   > Por onde começo a ler este projeto? Mostre os arquivos mais importantes e sugira um teste simples, sem alterar nada.
+
+3. **Confira as fontes** no **Resumo**. Abra os arquivos citados para acompanhar a explicação. Antes de permitir edições, [confira o que cada nível de acesso permite](docs/guia.md#dados-e-permissões).
+
+**Prefere testar com um texto?** Baixe um modelo em **Configurações → IA local** e cole um trecho no chat. O modelo integrado funciona sem internet após o download e recebe apenas texto.
+
+## 💡 Dúvidas rápidas
+
+<details>
+<summary><strong>Quais conversas aparecem em Sincronizadas?</strong></summary>
+
+A busca automática começa ligada e lê os históricos locais do Codex e do Claude Code. Conversas que só existem nos sites do ChatGPT ou do Claude ficam fora da lista. Para responder na sessão original, entre na conta pelo cliente correspondente. [Veja como escolher o destino](docs/guia.md#retome-uma-conversa).
+
+</details>
+
+<details>
+<summary><strong>Posso continuar escrevendo enquanto uma IA trabalha?</strong></summary>
+
+Sim. Em **Configurações → Geral → Enquanto a IA responde**, escolha se a próxima mensagem deve aguardar na fila ou redirecionar a tarefa. Você pode editar ou apagar um pedido enquanto ele aguarda. O modo Persistent redireciona diretamente. [Veja como funciona a fila](docs/guia.md#controle-o-contexto-e-a-fila).
+
+</details>
+
+<details>
+<summary><strong>Quanto custa usar? Onde vejo minhas cotas?</strong></summary>
+
+O aplicativo é gratuito para uso pessoal ou interno. Os provedores podem cobrar pelo uso ou exigir uma assinatura. Em **Perfil e uso**, escolha a conta e o espaço para consultar os limites e as datas de reposição que o serviço informar. Você também pode usar um modelo local compatível.
+
+</details>
+
+<details>
+<summary><strong>Qual arquivo devo baixar? Como recebo novidades?</strong></summary>
+
+Use o instalador para criar atalhos ou abra o EXE avulso. As duas opções são para Windows x64. O navegador integrado usa o WebView2 sob demanda.
 
 | Download | [1.4.1](https://github.com/Dounty67/AI-Universe/releases/tag/v1.4.1) | [2.0.1](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1) |
 | --- | ---: | ---: |
 | Instalador | 34,4 MiB | **22,1 MiB** |
 | Executável avulso | 22,5 MiB | 27,1 MiB |
 
-[![Instalador do AI Universe para Windows](docs/v2/instalador.png)](docs/atualizacao.md)
+Clique no **brilho** ao lado de **Contas e login** para ler as novidades. Com a verificação automática ligada, a edição Rust avisa no máximo uma vez a cada 24 horas e só quando existe uma versão mais recente. [Instalação e atualização](docs/atualizacao.md).
 
-O aplicativo é gratuito para uso pessoal ou interno. Serviços de IA podem consumir créditos ou exigir assinatura e ferramentas próprias. Antes de enviar, confira o modelo, os anexos e o acesso concedido. [Entenda o que sai do computador](docs/guia.md#dados-e-permissões).
+[![Prévia do instalador](docs/v2/instalador.png)](docs/atualizacao.md)
+
+</details>
 
 ---
 
-© 2026 Dounty67. Todos os direitos reservados. Este repositório distribui os executáveis oficiais e a documentação. [Licença de uso](LICENSE) · [Avisos de terceiros](docs/AVISOS.txt) · [Verificar downloads](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/SHA256SUMS.txt)
+<div align="center">
+  <img src="docs/v2/icone.png" width="54" alt="">
+  <p><a href="https://github.com/Dounty67/AI-Universe/issues"><strong>Relatar um problema</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/SHA256SUMS.txt">Verificar downloads</a> &nbsp; · &nbsp; <a href="LICENSE">Licença</a> &nbsp; · &nbsp; <a href="docs/AVISOS.txt">Avisos de terceiros</a></p>
+  <sub>© 2026 Dounty67. Todos os direitos reservados.</sub>
+</div>

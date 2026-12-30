@@ -15,7 +15,7 @@ O programa não inclui assinatura, créditos nem chaves. Os recursos disponívei
 
 ## Faça um primeiro teste
 
-Abra uma pasta conhecida com `Ctrl+O`, selecione um agente com acesso de leitura e crie um chat. Experimente este pedido.
+Para explorar arquivos, abra uma pasta conhecida com `Ctrl+O`, escolha um agente com acesso de leitura, como o OpenCode, e crie um chat. Se estiver usando o modelo local integrado, cole o texto que quer analisar diretamente na conversa.
 
 > Explique como este projeto inicia. Cite os arquivos de entrada e proponha um teste simples. Não modifique nada.
 
@@ -47,7 +47,9 @@ Se aparecer **Conferir envio**, use **Atualizar histórico** antes de repetir o 
 
 ## Controle o contexto e a fila
 
-Digite `/contexto` para consultar o limite do histórico local. A compactação automática começa em 80% por padrão. Use `/compactar` para reduzir os trechos antigos no próximo envio e `/expandir` para restaurar o contexto. As mensagens continuam no histórico. A porcentagem mede o espaço disponível para envio no app. Cada modelo contabiliza tokens à sua maneira.
+Em **chats locais e cópias**, espere a resposta terminar e a fila esvaziar. Digite `/contexto` para consultar o uso do histórico e ajustar o limite de compactação automática. O padrão é **80%**. Essa porcentagem mede o espaço ocupado no envio que o app prepara. A contagem de tokens varia por modelo.
+
+Use `/compactar` para encurtar o contexto antigo no próximo envio. Os dois últimos turnos ficam completos e as mensagens continuam no histórico. Use `/expandir` para restaurar o contexto e `/contexto` para reativar a compactação automática, se desejar. Na **sessão original** de uma conversa sincronizada, o Codex ou o Claude Code controla o contexto.
 
 Em **Configurações → Geral → Enquanto a IA responde**, **Aguardar** mantém o próximo pedido na fila. Edite ou descarte a mensagem antes de ela sair. **Redirecionar** solicita a interrupção e envia após a execução anterior encerrar. O modo Persistent redireciona sem mostrar a fila. Interromper uma execução preserva o que ela já gravou.
 
