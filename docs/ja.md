@@ -13,7 +13,7 @@
 
 <div align="center">
   <h3>AI とプロジェクトをひとつのウィンドウに</h3>
-  <p><strong>Codex</strong> や <strong>Claude Code</strong> のチャットを再開し、AI を切り替えながらファイルごとに変更を確認できます。</p>
+  <p>この PC に保存された <strong>Codex</strong> と <strong>Claude Code</strong> のチャットを自動同期し、AI を切り替えながらファイルごとに変更を確認できます。</p>
   <p>
     <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="バージョン 2.0.1"></a>
     <a href="atualizacao-ja.md"><img src="https://img.shields.io/badge/UI-100%25%20Rust-ff91ba?style=for-the-badge&amp;logo=rust&amp;logoColor=ffffff&amp;labelColor=2c213c" height="28" alt="UI 100% Rust"></a>
@@ -33,6 +33,14 @@
   <a href="atualizacao-ja.md"><strong>インストールと更新</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><strong>リリースノート</strong></a>
 </p>
+
+## 🧭 次回のアップデート
+
+| 🧑‍🤝‍🧑 1 つのチャットで最大 200 のサブエージェント | 🔑 サービスごとのアカウント管理 |
+| :--- | :--- |
+| **Codex** の元のセッションでもコピーでも、人物アイコンから上限を設定できます。「5 つのサブエージェントでこれらのモジュールをレビューし、結果をまとめて」と頼んでみてください。 | **アカウントとログイン**で、未導入のクライアントを WinGet でインストールし、アカウントを追加して Codex、Claude Code、OpenCode で使用するものを選べます。 |
+
+上限は Codex が同時に使用できるサブエージェント数です。実際の数はタスク、クライアント、サービスにより異なります。各サブエージェントが追加の利用枠を消費する場合があります。
 
 ## ✨ バージョン 2.0.1 の新機能
 

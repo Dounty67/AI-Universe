@@ -13,7 +13,7 @@
 
 <div align="center">
   <h3>在一个窗口中使用多种 AI，管理你的项目</h3>
-  <p>继续 <strong>Codex</strong> 或 <strong>Claude Code</strong> 中的对话，切换 AI，逐个文件查看改动。</p>
+  <p>自动同步本机上的 <strong>Codex</strong> 和 <strong>Claude Code</strong> 对话，切换 AI，逐个文件查看改动。</p>
   <p>
     <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=%E7%89%88%E6%9C%AC&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="版本 2.0.1"></a>
     <a href="atualizacao-zh.md"><img src="https://img.shields.io/badge/UI-100%25%20Rust-ff91ba?style=for-the-badge&amp;logo=rust&amp;logoColor=ffffff&amp;labelColor=2c213c" height="28" alt="UI 100% Rust"></a>
@@ -33,6 +33,14 @@
   <a href="atualizacao-zh.md"><strong>安装与更新</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><strong>发行说明</strong></a>
 </p>
+
+## 🧭 下个版本预告
+
+| 🧑‍🤝‍🧑 单个对话最多 200 个子代理 | 🔑 按服务商管理账户 |
+| :--- | :--- |
+| 在 **Codex** 的原始会话或副本中，点击多人图标设置上限。可以试着说“请用 5 个子代理审查这些模块并汇总结果”。 | 在**账户和登录**中，通过 WinGet 安装缺少的客户端，添加多个账户，并为 Codex、Claude Code 或 OpenCode 选择要使用的账户。 |
+
+上限指 Codex 可同时使用的子代理数量。实际数量取决于任务、客户端和服务。每个子代理都可能消耗额外额度。
 
 ## ✨ 2.0.1 版更新内容
 

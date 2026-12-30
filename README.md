@@ -13,7 +13,7 @@
 
 <div align="center">
   <h3>Suas IAs e seus projetos em uma só janela</h3>
-  <p>Retome uma conversa do <strong>Codex</strong> ou do <strong>Claude Code</strong>, troque de IA e revise as mudanças arquivo por arquivo.</p>
+  <p>Sincronize as conversas locais do <strong>Codex</strong> e do <strong>Claude Code</strong>, troque de IA e revise as mudanças arquivo por arquivo.</p>
   <p>
     <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=Vers%C3%A3o&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="Versão 2.0.1"></a>
     <a href="docs/atualizacao.md"><img src="https://img.shields.io/badge/Interface-100%25%20Rust-ff91ba?style=for-the-badge&amp;logo=rust&amp;logoColor=ffffff&amp;labelColor=2c213c" height="28" alt="Interface 100% Rust"></a>
@@ -33,6 +33,14 @@
   <a href="docs/atualizacao.md"><strong>Instalação e atualização</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><strong>Notas da versão</strong></a>
 </p>
+
+## 🧭 Na próxima atualização
+
+| 🧑‍🤝‍🧑 Até 200 subagentes em um chat | 🔑 Suas contas por provedor |
+| :--- | :--- |
+| No **Codex**, ajuste o limite no ícone de pessoas, tanto na sessão original quanto na cópia. Experimente pedir “Use 5 subagentes para revisar estes módulos e reunir os resultados”. | Em **Contas e login**, instale os clientes que faltam com o WinGet, adicione contas e selecione qual usar no Codex, no Claude Code ou pelo OpenCode. |
+
+O limite controla quantos subagentes o Codex pode usar ao mesmo tempo. A quantidade efetiva depende da tarefa, do cliente e do serviço. Cada subagente pode consumir cota adicional.
 
 ## ✨ O que mudou na versão 2.0.1
 
