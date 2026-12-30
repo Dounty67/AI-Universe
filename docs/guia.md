@@ -2,6 +2,12 @@
 
 # Do primeiro pedido à revisão
 
+## Escolha o idioma
+
+Pressione `Ctrl+,` e abra **Geral → Idioma**. Em **Automático**, o AI Universe segue o idioma de exibição do Windows ao iniciar. Se o idioma estiver fora da lista, a interface abre em inglês.
+
+Escolha **Português (Brasil)**, **English** (inglês), **Español** (espanhol), **日本語** (japonês) ou **简体中文** (chinês simplificado). A mudança é imediata e fica salva no perfil. As mensagens antigas e os nomes dos arquivos permanecem como estão.
+
 ## Escolha como trabalhar
 
 | Caminho | O que preparar | Quando usar |

@@ -34,6 +34,9 @@ Responda na sessão original ou crie uma cópia com o contexto recente. Na cópi
 **⚡ Interface e instalador 100% em Rust**<br>
 O instalador ficou **36% menor** que o da versão 1.4.1. O download passou de **34,4 para 22,1 MiB**. Você pode abrir o app sem instalar Python, Node.js ou Electron.
 
+**🌐 Cinco idiomas**<br>
+O AI Universe acompanha o idioma do Windows. Em **Configurações → Geral → Idioma**, escolha **Português (Brasil)**, **English**, **Español**, **日本語** ou **简体中文**.
+
 > [!IMPORTANT]
 > **Já usa a versão 1.x?** A edição Rust começa com um perfil separado. Seus chats antigos ficam no PC, sem migração automática. [Veja o que guardar antes de atualizar](docs/atualizacao.md#venho-da-versão-1x).
 

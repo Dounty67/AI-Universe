@@ -17,6 +17,7 @@
 - **Automatic sync.** Press `Ctrl+U` to resume local Codex and Claude Code sessions. New messages appear automatically. Chats saved only on the ChatGPT or Claude website aren't included.
 - **Switch providers.** Keep working in the original session, or make a separate copy with recent context to try OpenCode or a local model.
 - **A 36% smaller installer.** The installer and chat interface are written entirely in Rust. The installer download went from 34.4 to 22.1 MiB.
+- **Five languages.** The app follows your Windows display language and defaults to English if it is unsupported. Open **Settings → General → Language** to switch to Brazilian Portuguese, English, Spanish, Japanese or Simplified Chinese.
 
 ![Chat, file review, skills and appearance settings in a sample project](v2/demonstracao.gif)
 
