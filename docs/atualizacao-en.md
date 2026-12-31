@@ -12,14 +12,14 @@
 
 | What you need | Choose |
 | --- | --- |
-| First installation | [Installer 2.0.1](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-Setup-2.0.1.exe) |
-| Run the app without installing shortcuts | [Standalone EXE 2.0.1](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-2.0.1.exe) |
+| First installation | [Installer 2.0.2](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-Setup-2.0.2.exe) |
+| Run the app without installing shortcuts | [Standalone EXE 2.0.2](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-2.0.2.exe) |
 | Upgrade from AI Universe 1.x | [Back up your previous profile](#upgrading-from-1x) |
 | Update the Rust edition | [Check for updates in the app](#update-notifications) |
 
 ## Upgrading from 1.x
 
-**The Rust edition starts with a separate profile.** Replacing the executable leaves your old folder on disk. Version 2.0.1 does not automatically migrate chats, sign-ins, settings or GitHub backups from 1.x.
+**The Rust edition starts with a separate profile.** Replacing the executable leaves your old folder on disk. Version 2.0.2 does not automatically migrate chats, sign-ins, settings or GitHub backups from 1.x.
 
 1. Finish any tasks, exit the app and check that it has closed in the system tray.
 2. Press `Win+R`, paste `%LOCALAPPDATA%\AI-Universe-Dados` and press Enter. Keep a copy of the folder in a private location. Back up project files separately.
@@ -49,21 +49,21 @@ With automatic checks enabled and GitHub accessible, the app checks for updates 
 
 ## Verify a download
 
-Compare the downloaded file's SHA-256 hash with the matching filename in [SHA256SUMS.txt](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/SHA256SUMS.txt). Open PowerShell in your download folder and run the command for your file.
+Compare the downloaded file's SHA-256 hash with the matching filename in [SHA256SUMS.txt](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/SHA256SUMS.txt). Open PowerShell in your download folder and run the command for your file.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\AI-Universe-Setup-2.0.1.exe"
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\AI-Universe-2.0.1.exe"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\AI-Universe-Setup-2.0.2.exe"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\AI-Universe-2.0.2.exe"
 ```
 
-If the values differ, discard the download and return to the [official release](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1). The Rust updater verifies the manifest's Ed25519 signature, the package origin, its size and its SHA-256 hash. This signature applies to the update manifest. Windows may still show an unknown publisher warning when you open the EXE.
+If the values differ, discard the download and return to the [official release](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2). The Rust updater verifies the manifest's Ed25519 signature, the package origin, its size and its SHA-256 hash. This signature applies to the update manifest. Windows may still show an unknown publisher warning when you open the EXE.
 
 ## Troubleshooting
 
 | Issue | What to check |
 | --- | --- |
 | The window disappeared when I closed it | Click the fox near the clock or reopen the shortcut. Press **Ctrl+Q** to quit completely. |
-| The window turned black when I restored it | Check that you're running 2.0.1. If it persists, note how you reopened it and your Windows display scale. |
+| The window turned black when I restored it | Check that you're running 2.0.2. If it persists, note how you reopened it and your Windows display scale. |
 | My chat list is empty | Check your app edition and Windows profile. The 1.x and Rust editions use different folders. |
 | No update notification appeared | Check whether a newer version exists, whether checks are enabled and whether you postponed the reminder. You can check manually in the Rust edition. |
 | The app won't restart to install | Finish calls and tasks, complete pending sign-ins or operations and check write access to the folder containing the EXE. |

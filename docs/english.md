@@ -15,26 +15,33 @@
   <h3>Your AI tools and projects in one window</h3>
   <p>Automatically sync local <strong>Codex</strong> and <strong>Claude Code</strong> conversations, switch models and review changes file by file.</p>
   <p>
-    <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=Version&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="Version 2.0.1"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=Version&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="Version 2.0.2"></a>
     <a href="atualizacao-en.md"><img src="https://img.shields.io/badge/Interface-100%25%20Rust-ff91ba?style=for-the-badge&amp;logo=rust&amp;logoColor=ffffff&amp;labelColor=2c213c" height="28" alt="Interface 100% Rust"></a>
     <a href="https://github.com/Dounty67/AI-Universe/releases"><img src="https://img.shields.io/github/downloads/Dounty67/AI-Universe/total?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff&amp;labelColor=2c213c&amp;color=ffae66&amp;label=Downloads&amp;cacheSeconds=300" height="28" alt="Total downloads across all files and releases"></a>
   </p>
   <p>
-    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-Setup-2.0.1.exe"><img src="v2/instalar-en.svg" height="46" alt="Download installer"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-Setup-2.0.2.exe"><img src="v2/instalar-en.svg" height="46" alt="Download installer"></a>
     &nbsp;
-    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-2.0.1.exe"><img src="v2/avulso-en.svg" height="46" alt="Standalone EXE"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-2.0.2.exe"><img src="v2/avulso-en.svg" height="46" alt="Standalone EXE"></a>
     <br>
-    <sub>Windows x64 &nbsp; · &nbsp; 22.1 MiB installer &nbsp; · &nbsp; Free for personal and internal use</sub>
+    <sub>Windows x64 &nbsp; · &nbsp; 22.2 MiB installer &nbsp; · &nbsp; Free for personal and internal use</sub>
   </p>
 </div>
 
 <p align="center">
   <a href="guia-en.md"><strong>Quick start</strong></a> &nbsp; · &nbsp;
   <a href="atualizacao-en.md"><strong>Installation and updates</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><strong>Release notes</strong></a>
+  <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2"><strong>Release notes</strong></a>
 </p>
 
-## 🧭 Coming in the next update
+## ✨ What’s new in 2.0.2
+
+- Choose Codex models directly in the picker.
+- Open OpenCode previews in the AI Universe browser.
+- See project images opened by OpenCode in the chat.
+- Choose which skills update automatically.
+
+## 🧭 More in AI Universe
 
 | 🧑‍🤝‍🧑 Up to 200 subagents in one chat | 🔑 Accounts grouped by provider |
 | :--- | :--- |
@@ -114,7 +121,7 @@ AI Universe is free for personal or internal use. Providers may charge for usage
 
 Use the installer to create shortcuts or open the standalone EXE. Both run on Windows x64. The embedded browser loads WebView2 on demand.
 
-| Download | [1.4.1](https://github.com/Dounty67/AI-Universe/releases/tag/v1.4.1) | [2.0.1](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1) |
+| Download | [1.4.1](https://github.com/Dounty67/AI-Universe/releases/tag/v1.4.1) | [2.0.1](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2) |
 | --- | ---: | ---: |
 | Installer | 34.4 MiB | **22.1 MiB** |
 | Standalone EXE | 22.5 MiB | 27.1 MiB |
@@ -129,6 +136,6 @@ Click the **sparkle icon** next to **Accounts & sign-in** for release highlights
 
 <div align="center">
   <img src="v2/icone.png" width="54" alt="">
-  <p><a href="https://github.com/Dounty67/AI-Universe/issues"><strong>Report an issue</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/SHA256SUMS.txt">Verify downloads</a> &nbsp; · &nbsp; <a href="../LICENSE">License</a> &nbsp; · &nbsp; <a href="AVISOS.txt">Third-party notices</a></p>
+  <p><a href="https://github.com/Dounty67/AI-Universe/issues"><strong>Report an issue</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/SHA256SUMS.txt">Verify downloads</a> &nbsp; · &nbsp; <a href="../LICENSE">License</a> &nbsp; · &nbsp; <a href="AVISOS.txt">Third-party notices</a></p>
   <sub>© 2026 Dounty67. All rights reserved.</sub>
 </div>

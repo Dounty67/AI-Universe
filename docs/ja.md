@@ -15,26 +15,33 @@
   <h3>AI とプロジェクトをひとつのウィンドウに</h3>
   <p>この PC に保存された <strong>Codex</strong> と <strong>Claude Code</strong> のチャットを自動同期し、AI を切り替えながらファイルごとに変更を確認できます。</p>
   <p>
-    <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="バージョン 2.0.1"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="バージョン 2.0.2"></a>
     <a href="atualizacao-ja.md"><img src="https://img.shields.io/badge/UI-100%25%20Rust-ff91ba?style=for-the-badge&amp;logo=rust&amp;logoColor=ffffff&amp;labelColor=2c213c" height="28" alt="UI 100% Rust"></a>
     <a href="https://github.com/Dounty67/AI-Universe/releases"><img src="https://img.shields.io/github/downloads/Dounty67/AI-Universe/total?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff&amp;labelColor=2c213c&amp;color=ffae66&amp;label=%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89&amp;cacheSeconds=300" height="28" alt="全バージョンのファイルの合計ダウンロード数"></a>
   </p>
   <p>
-    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-Setup-2.0.1.exe"><img src="v2/instalar-ja.svg" height="46" alt="インストーラー"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-Setup-2.0.2.exe"><img src="v2/instalar-ja.svg" height="46" alt="インストーラー"></a>
     &nbsp;
-    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-2.0.1.exe"><img src="v2/avulso-ja.svg" height="46" alt="単体版 EXE"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-2.0.2.exe"><img src="v2/avulso-ja.svg" height="46" alt="単体版 EXE"></a>
     <br>
-    <sub>Windows x64 &nbsp; · &nbsp; インストーラー 22.1 MiB &nbsp; · &nbsp; 個人利用・組織内利用は無料</sub>
+    <sub>Windows x64 &nbsp; · &nbsp; インストーラー 22.2 MiB &nbsp; · &nbsp; 個人利用・組織内利用は無料</sub>
   </p>
 </div>
 
 <p align="center">
   <a href="guia-ja.md"><strong>使い方</strong></a> &nbsp; · &nbsp;
   <a href="atualizacao-ja.md"><strong>インストールと更新</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><strong>リリースノート</strong></a>
+  <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2"><strong>リリースノート</strong></a>
 </p>
 
-## 🧭 次回のアップデート
+## ✨ バージョン 2.0.2 の新機能
+
+- 一覧で Codex のモデルを直接選べます。
+- OpenCode のプレビューを AI Universe のブラウザーで開けます。
+- OpenCode がプロジェクトで開いた画像をチャットで確認できます。
+- 自動更新するスキルを選べます。
+
+## 🧭 AI Universe のその他の機能
 
 | 🧑‍🤝‍🧑 1 つのチャットで最大 200 のサブエージェント | 🔑 サービスごとのアカウント管理 |
 | :--- | :--- |
@@ -114,7 +121,7 @@ AI Universe は Windows の表示言語に合わせて起動します。「**[�
 
 ショートカットを作成する場合はインストーラーを使います。単体の EXE ファイルを直接開くこともできます。どちらも Windows x64 用です。内蔵ブラウザーは必要に応じて WebView2 を使用します。
 
-| ダウンロードサイズ | [1.4.1](https://github.com/Dounty67/AI-Universe/releases/tag/v1.4.1) | [2.0.1](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1) |
+| ダウンロードサイズ | [1.4.1](https://github.com/Dounty67/AI-Universe/releases/tag/v1.4.1) | [2.0.1](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2) |
 | --- | ---: | ---: |
 | インストーラー | 34.4 MiB | **22.1 MiB** |
 | 単体の実行ファイル | 22.5 MiB | 27.1 MiB |
@@ -129,6 +136,6 @@ AI Universe は Windows の表示言語に合わせて起動します。「**[�
 
 <div align="center">
   <img src="v2/icone.png" width="54" alt="">
-  <p><a href="https://github.com/Dounty67/AI-Universe/issues"><strong>問題を報告する</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/SHA256SUMS.txt">ダウンロードの検証</a> &nbsp; · &nbsp; <a href="../LICENSE">ライセンス</a> &nbsp; · &nbsp; <a href="AVISOS.txt">第三者に関する通知</a></p>
+  <p><a href="https://github.com/Dounty67/AI-Universe/issues"><strong>問題を報告する</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/SHA256SUMS.txt">ダウンロードの検証</a> &nbsp; · &nbsp; <a href="../LICENSE">ライセンス</a> &nbsp; · &nbsp; <a href="AVISOS.txt">第三者に関する通知</a></p>
   <sub>© 2026 Dounty67. All rights reserved.</sub>
 </div>

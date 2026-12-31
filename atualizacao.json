@@ -1,17 +1,16 @@
 {
-  "versao": "2.0.1",
-  "titulo": "AI Universe 2.0.1",
-  "data": "30/12/2026",
+  "versao": "2.0.2",
+  "titulo": "AI Universe 2.0.2",
+  "data": "31/12/2026",
   "novidades": [
-    "A edição Rust usa outro perfil. Guarde uma cópia da pasta AI-Universe-Dados antes de atualizar. As conversas da 1.x permanecem no PC, sem migração automática.",
-    "Interface e instalador nativos em Rust, com novo ícone e Workshop de skills.",
-    "Retome conversas locais do Codex e Claude Code, acompanhe os subagentes e revise os arquivos de cada chat.",
-    "Acesso total permanece na conversa autorizada após reiniciar. Corrigida a tela preta ao voltar da bandeja.",
-    "Veja as novidades pelo ícone de brilho na lateral. O aviso de atualização só aparece quando há uma nova versão e no máximo uma vez a cada 24 horas."
+    "Escolha modelos do Codex direto no seletor.",
+    "Abra prévias do OpenCode no navegador do AI Universe.",
+    "Veja no chat as imagens que o OpenCode abriu no projeto.",
+    "Escolha quais skills podem se atualizar sozinhas."
   ],
-  "download": "https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-2.0.1.exe",
-  "sha256": "453dce10d8724713b7b19aba690c6d1b247159bc77a2e74f94af01cab3983816",
-  "tamanho": 28381184,
+  "download": "https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-2.0.2.exe",
+  "sha256": "2c48aedf7cbcb0c8c37f62da50f4b663851a0b441cac42332d20e897e9764ac5",
+  "tamanho": 28678656,
   "edicao": "rust-windows-x64",
-  "assinatura": "E9D4EB4A32305C93EBA6F5AD3802C199AF7347F8F10A2907A4775671371F37D6B52DCE5B66471B353410E31C696B1633CD39AA9409D29A9C985D1CA51219F909"
+  "assinatura": "2E736867B2483680D3A2DC8DCCD845ABAE48876AC85FC5E334526DEB45D40161900623B492AACCAD3D52D4B42DAC32D4DA92FD0D8ECEB55E2564CCCB4BBFAE09"
 }

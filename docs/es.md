@@ -15,26 +15,33 @@
   <h3>Tus IA y tus proyectos en una sola ventana</h3>
   <p>Sincroniza los chats locales de <strong>Codex</strong> y <strong>Claude Code</strong>, cambia de IA y revisa los cambios archivo por archivo.</p>
   <p>
-    <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=Versi%C3%B3n&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="Versión 2.0.1"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=Versi%C3%B3n&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="Versión 2.0.2"></a>
     <a href="atualizacao-es.md"><img src="https://img.shields.io/badge/Interfaz-100%25%20Rust-ff91ba?style=for-the-badge&amp;logo=rust&amp;logoColor=ffffff&amp;labelColor=2c213c" height="28" alt="Interfaz 100% Rust"></a>
     <a href="https://github.com/Dounty67/AI-Universe/releases"><img src="https://img.shields.io/github/downloads/Dounty67/AI-Universe/total?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff&amp;labelColor=2c213c&amp;color=ffae66&amp;label=Descargas&amp;cacheSeconds=300" height="28" alt="Descargas de todos los archivos y versiones"></a>
   </p>
   <p>
-    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-Setup-2.0.1.exe"><img src="v2/instalar-es.svg" height="46" alt="Descargar instalador"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-Setup-2.0.2.exe"><img src="v2/instalar-es.svg" height="46" alt="Descargar instalador"></a>
     &nbsp;
-    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-2.0.1.exe"><img src="v2/avulso-es.svg" height="46" alt="EXE sin instalar"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-2.0.2.exe"><img src="v2/avulso-es.svg" height="46" alt="EXE sin instalar"></a>
     <br>
-    <sub>Windows x64 &nbsp; · &nbsp; Instalador de 22,1 MiB &nbsp; · &nbsp; Gratis para uso personal e interno</sub>
+    <sub>Windows x64 &nbsp; · &nbsp; Instalador de 22,2 MiB &nbsp; · &nbsp; Gratis para uso personal e interno</sub>
   </p>
 </div>
 
 <p align="center">
   <a href="guia-es.md"><strong>Guía rápida</strong></a> &nbsp; · &nbsp;
   <a href="atualizacao-es.md"><strong>Instalación y actualización</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><strong>Notas de la versión</strong></a>
+  <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2"><strong>Notas de la versión</strong></a>
 </p>
 
-## 🧭 En la próxima actualización
+## ✨ Novedades de la versión 2.0.2
+
+- Elige modelos de Codex directamente en el selector.
+- Abre las vistas previas de OpenCode en el navegador de AI Universe.
+- Ve en el chat las imágenes del proyecto que abrió OpenCode.
+- Elige qué skills se actualizan automáticamente.
+
+## 🧭 Más en AI Universe
 
 | 🧑‍🤝‍🧑 Hasta 200 subagentes en un chat | 🔑 Cuentas por proveedor |
 | :--- | :--- |
@@ -114,7 +121,7 @@ La aplicación es gratuita para uso personal o interno. Los proveedores pueden c
 
 Usa el instalador para crear accesos directos o abre el EXE independiente. Ambas opciones son para Windows x64. El navegador integrado usa WebView2 cuando lo necesita.
 
-| Descarga | [1.4.1](https://github.com/Dounty67/AI-Universe/releases/tag/v1.4.1) | [2.0.1](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1) |
+| Descarga | [1.4.1](https://github.com/Dounty67/AI-Universe/releases/tag/v1.4.1) | [2.0.1](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2) |
 | --- | ---: | ---: |
 | Instalador | 34,4 MiB | **22,1 MiB** |
 | Ejecutable independiente | 22,5 MiB | 27,1 MiB |
@@ -129,6 +136,6 @@ Haz clic en el **icono de destellos** junto a **Cuentas y acceso** para leer las
 
 <div align="center">
   <img src="v2/icone.png" width="54" alt="">
-  <p><a href="https://github.com/Dounty67/AI-Universe/issues"><strong>Informar de un problema</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/SHA256SUMS.txt">Verificar descargas</a> &nbsp; · &nbsp; <a href="../LICENSE">Licencia</a> &nbsp; · &nbsp; <a href="AVISOS.txt">Avisos de terceros</a></p>
+  <p><a href="https://github.com/Dounty67/AI-Universe/issues"><strong>Informar de un problema</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/SHA256SUMS.txt">Verificar descargas</a> &nbsp; · &nbsp; <a href="../LICENSE">Licencia</a> &nbsp; · &nbsp; <a href="AVISOS.txt">Avisos de terceros</a></p>
   <sub>© 2026 Dounty67. Todos los derechos reservados.</sub>
 </div>

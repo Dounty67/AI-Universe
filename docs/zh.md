@@ -15,26 +15,33 @@
   <h3>在一个窗口中使用多种 AI，管理你的项目</h3>
   <p>自动同步本机上的 <strong>Codex</strong> 和 <strong>Claude Code</strong> 对话，切换 AI，逐个文件查看改动。</p>
   <p>
-    <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=%E7%89%88%E6%9C%AC&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="版本 2.0.1"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=%E7%89%88%E6%9C%AC&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="版本 2.0.2"></a>
     <a href="atualizacao-zh.md"><img src="https://img.shields.io/badge/UI-100%25%20Rust-ff91ba?style=for-the-badge&amp;logo=rust&amp;logoColor=ffffff&amp;labelColor=2c213c" height="28" alt="UI 100% Rust"></a>
     <a href="https://github.com/Dounty67/AI-Universe/releases"><img src="https://img.shields.io/github/downloads/Dounty67/AI-Universe/total?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff&amp;labelColor=2c213c&amp;color=ffae66&amp;label=%E4%B8%8B%E8%BD%BD%E9%87%8F&amp;cacheSeconds=300" height="28" alt="所有版本的文件下载总次数"></a>
   </p>
   <p>
-    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-Setup-2.0.1.exe"><img src="v2/instalar-zh.svg" height="46" alt="下载安装程序"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-Setup-2.0.2.exe"><img src="v2/instalar-zh.svg" height="46" alt="下载安装程序"></a>
     &nbsp;
-    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-2.0.1.exe"><img src="v2/avulso-zh.svg" height="46" alt="独立版 EXE"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-2.0.2.exe"><img src="v2/avulso-zh.svg" height="46" alt="独立版 EXE"></a>
     <br>
-    <sub>Windows x64 &nbsp; · &nbsp; 安装程序 22.1 MiB &nbsp; · &nbsp; 个人及组织内部使用免费</sub>
+    <sub>Windows x64 &nbsp; · &nbsp; 安装程序 22.2 MiB &nbsp; · &nbsp; 个人及组织内部使用免费</sub>
   </p>
 </div>
 
 <p align="center">
   <a href="guia-zh.md"><strong>快速入门</strong></a> &nbsp; · &nbsp;
   <a href="atualizacao-zh.md"><strong>安装与更新</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1"><strong>发行说明</strong></a>
+  <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2"><strong>发行说明</strong></a>
 </p>
 
-## 🧭 下个版本预告
+## ✨ 2.0.2 版更新内容
+
+- 在列表中直接选择 Codex 模型。
+- 在 AI Universe 的浏览器中打开 OpenCode 预览。
+- 在聊天中查看 OpenCode 打开的项目图片。
+- 选择哪些技能可以自动更新。
+
+## 🧭 AI Universe 的更多功能
 
 | 🧑‍🤝‍🧑 单个对话最多 200 个子代理 | 🔑 按服务商管理账户 |
 | :--- | :--- |
@@ -114,7 +121,7 @@ AI Universe 默认跟随 Windows 的显示语言。你可以在[**设置 → 常
 
 要创建快捷方式，请使用安装程序。你也可以直接运行独立的 EXE 文件。两者都适用于 Windows x64。内置浏览器会按需使用 WebView2。
 
-| 下载文件 | [1.4.1](https://github.com/Dounty67/AI-Universe/releases/tag/v1.4.1) | [2.0.1](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1) |
+| 下载文件 | [1.4.1](https://github.com/Dounty67/AI-Universe/releases/tag/v1.4.1) | [2.0.1](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2) |
 | --- | ---: | ---: |
 | 安装程序 | 34.4 MiB | **22.1 MiB** |
 | 独立可执行文件 | 22.5 MiB | 27.1 MiB |
@@ -129,6 +136,6 @@ AI Universe 默认跟随 Windows 的显示语言。你可以在[**设置 → 常
 
 <div align="center">
   <img src="v2/icone.png" width="54" alt="">
-  <p><a href="https://github.com/Dounty67/AI-Universe/issues"><strong>报告问题</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/SHA256SUMS.txt">验证下载文件</a> &nbsp; · &nbsp; <a href="../LICENSE">许可证</a> &nbsp; · &nbsp; <a href="AVISOS.txt">第三方声明</a></p>
+  <p><a href="https://github.com/Dounty67/AI-Universe/issues"><strong>报告问题</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/SHA256SUMS.txt">验证下载文件</a> &nbsp; · &nbsp; <a href="../LICENSE">许可证</a> &nbsp; · &nbsp; <a href="AVISOS.txt">第三方声明</a></p>
   <sub>© 2026 Dounty67。保留所有权利。</sub>
 </div>

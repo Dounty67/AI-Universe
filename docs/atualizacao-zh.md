@@ -12,14 +12,14 @@
 
 | 当前情况 | 建议选择 |
 | --- | --- |
-| 首次安装 | [2.0.1 版安装程序](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-Setup-2.0.1.exe) |
-| 想直接运行程序，无需创建快捷方式 | [2.0.1 版独立可执行文件](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-2.0.1.exe) |
+| 首次安装 | [2.0.2 版安装程序](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-Setup-2.0.2.exe) |
+| 想直接运行程序，无需创建快捷方式 | [2.0.2 版独立可执行文件](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-2.0.2.exe) |
 | 正在使用 AI Universe 1.x 版 | [保留旧版用户配置](#从-1x-版升级) |
 | 正在使用 Rust 版 | [在应用内检查更新](#更新提醒机制) |
 
 ## 从 1.x 版升级
 
-**首次启动时，Rust 版会使用独立的用户配置。** 替换可执行文件后，旧版文件夹仍会保留在磁盘上。2.0.1 版不会自动迁移 1.x 版的对话、登录信息、设置或 GitHub 备份。
+**首次启动时，Rust 版会使用独立的用户配置。** 替换可执行文件后，旧版文件夹仍会保留在磁盘上。2.0.2 版不会自动迁移 1.x 版的对话、登录信息、设置或 GitHub 备份。
 
 1. 完成正在执行的任务，关闭应用，并确认时钟旁的系统托盘中已没有应用图标。
 2. 按 `Win+R`，粘贴 `%LOCALAPPDATA%\AI-Universe-Dados`，然后按 Enter。将该文件夹备份到安全的私人存储位置。项目文件请另行备份。
@@ -49,21 +49,21 @@
 
 ## 验证下载文件
 
-请将下载文件的 SHA-256 值与 [SHA256SUMS.txt](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/SHA256SUMS.txt) 中同名文件所在行的值进行对比。在保存下载文件的文件夹中打开 PowerShell，执行对应的命令。
+请将下载文件的 SHA-256 值与 [SHA256SUMS.txt](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/SHA256SUMS.txt) 中同名文件所在行的值进行对比。在保存下载文件的文件夹中打开 PowerShell，执行对应的命令。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\AI-Universe-Setup-2.0.1.exe"
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\AI-Universe-2.0.1.exe"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\AI-Universe-Setup-2.0.2.exe"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\AI-Universe-2.0.2.exe"
 ```
 
-如果两者不一致，请删除下载的文件，返回[官方发布页面](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1)重新下载。Rust 版更新程序会验证更新清单的 Ed25519 签名，以及更新包的来源、大小和 SHA-256 值。此签名仅供更新程序验证。打开 EXE 文件时，Windows 仍可能提示发布者未知。
+如果两者不一致，请删除下载的文件，返回[官方发布页面](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2)重新下载。Rust 版更新程序会验证更新清单的 Ed25519 签名，以及更新包的来源、大小和 SHA-256 值。此签名仅供更新程序验证。打开 EXE 文件时，Windows 仍可能提示发布者未知。
 
 ## 故障排除
 
 | 问题 | 排查方法 |
 | --- | --- |
 | 关闭后窗口消失了 | 点击时钟旁的狐狸图标，或重新打开快捷方式。要完全退出，请按 **Ctrl+Q**。 |
-| 重新打开后窗口一片黑 | 确认当前版本为 2.0.1。如果问题仍然存在，请记下重新打开窗口的操作步骤和 Windows 显示缩放比例。 |
+| 重新打开后窗口一片黑 | 确认当前版本为 2.0.2。如果问题仍然存在，请记下重新打开窗口的操作步骤和 Windows 显示缩放比例。 |
 | 对话列表为空 | 核对应用版本和 Windows 用户配置。1.x 版和 Rust 版的文件分别保存在不同的文件夹中。 |
 | 没有看到更新提醒 | 检查是否有更高版本可用、是否启用了自动检查，以及是否推迟过提醒。在 Rust 版中也可手动检查。 |
 | 应用无法重启以安装更新 | 结束通话和任务，完成尚未结束的登录或其他操作，并检查 EXE 所在文件夹的写入权限。 |

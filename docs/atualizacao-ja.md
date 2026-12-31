@@ -12,14 +12,14 @@
 
 | 状況 | おすすめの方法 |
 | --- | --- |
-| 初めてインストールする | [インストーラー 2.0.1](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-Setup-2.0.1.exe) |
-| ショートカットを作成せずに起動したい | [単体の実行ファイル 2.0.1](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/AI-Universe-2.0.1.exe) |
+| 初めてインストールする | [インストーラー 2.0.2](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-Setup-2.0.2.exe) |
+| ショートカットを作成せずに起動したい | [単体の実行ファイル 2.0.2](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-2.0.2.exe) |
 | AI Universe 1.x を使っている | [以前のプロファイルを保存する](#旧版からの移行) |
 | Rust 版を使っている | [アプリで更新を確認する](#更新通知の仕組み) |
 
 ## 旧版からの移行
 
-**Rust 版を初めて起動すると、別のプロファイルが表示されます。** 実行ファイルを置き換えても、以前のフォルダーはディスクに残ります。バージョン 2.0.1 では、1.x のチャット、ログイン情報、設定、GitHub のバックアップは自動的には移行されません。
+**Rust 版を初めて起動すると、別のプロファイルが表示されます。** 実行ファイルを置き換えても、以前のフォルダーはディスクに残ります。バージョン 2.0.2 では、1.x のチャット、ログイン情報、設定、GitHub のバックアップは自動的には移行されません。
 
 1. 実行中のタスクを終了し、アプリを閉じます。時計の横にある通知領域からアプリのアイコンが消えたことを確認してください。
 2. `Win+R` を押し、`%LOCALAPPDATA%\AI-Universe-Dados` を貼り付けて Enter キーを押します。このフォルダーのコピーを自分だけがアクセスできる場所に保存してください。プロジェクトのファイルは別に保存します。
@@ -49,21 +49,21 @@
 
 ## ダウンロードしたファイルを検証する
 
-ダウンロードしたファイルの SHA-256 を、[SHA256SUMS.txt](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.1/SHA256SUMS.txt) の同じファイル名の行にある値と比較します。ファイルを保存したフォルダーで PowerShell を開き、該当するコマンドを実行してください。
+ダウンロードしたファイルの SHA-256 を、[SHA256SUMS.txt](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/SHA256SUMS.txt) の同じファイル名の行にある値と比較します。ファイルを保存したフォルダーで PowerShell を開き、該当するコマンドを実行してください。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\AI-Universe-Setup-2.0.1.exe"
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\AI-Universe-2.0.1.exe"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\AI-Universe-Setup-2.0.2.exe"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\AI-Universe-2.0.2.exe"
 ```
 
-値が一致しない場合は、ダウンロードしたファイルを破棄し、[公式リリースページ](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.1)に戻ってください。Rust 版の更新プログラムは、マニフェストの Ed25519 署名と、パッケージの配布元、サイズ、SHA-256 を検証します。この署名は更新プログラム専用です。EXE ファイルを開くと、Windows に「発行元が不明」という警告が表示される場合があります。
+値が一致しない場合は、ダウンロードしたファイルを破棄し、[公式リリースページ](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2)に戻ってください。Rust 版の更新プログラムは、マニフェストの Ed25519 署名と、パッケージの配布元、サイズ、SHA-256 を検証します。この署名は更新プログラム専用です。EXE ファイルを開くと、Windows に「発行元が不明」という警告が表示される場合があります。
 
 ## トラブルシューティング
 
 | 症状 | 確認すること |
 | --- | --- |
 | 閉じるボタンを押すとウィンドウが消えた | 時計の横にあるキツネのアイコンをクリックするか、ショートカットを開いてください。完全に終了するには **Ctrl+Q** を押します。 |
-| 再表示したウィンドウが真っ黒になった | バージョンが 2.0.1 かどうかを確認してください。解決しなければ、ウィンドウを再表示した手順と Windows のディスプレイの拡大率を記録してください。 |
+| 再表示したウィンドウが真っ黒になった | バージョンが 2.0.2 かどうかを確認してください。解決しなければ、ウィンドウを再表示した手順と Windows のディスプレイの拡大率を記録してください。 |
 | チャットの一覧が空になっている | アプリのエディションと Windows のユーザープロファイルを確認してください。1.x と Rust 版のファイルは別々のフォルダーに保存されます。 |
 | 更新通知が表示されない | インストール済みのものより新しいバージョンがあるか、自動チェックが有効か、通知を延期していないかを確認してください。Rust 版では手動で更新を確認してください。 |
 | 更新時にアプリが再起動しない | 通話とタスクを終了し、途中のログインや保留中の操作を完了してください。EXE ファイルのあるフォルダーに書き込めることも確認してください。 |
