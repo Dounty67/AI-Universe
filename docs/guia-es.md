@@ -8,7 +8,7 @@
 
 [AI Universe](es.md) / Guía rápida &nbsp; · &nbsp; [Instalación y actualización](atualizacao-es.md)
 
-# De la primera solicitud a la revisión
+# Guía de AI Universe para Windows
 
 ## Elige el idioma
 
@@ -55,6 +55,14 @@ La revisión puede incluir cambios que otra herramienta haya hecho mientras el a
 
 Si aparece **Ver envío**, usa **Actualizar historial** antes de repetir la solicitud. Es posible que la respuesta se haya guardado en el cliente de origen aunque haya fallado la conexión. La sincronización local no recupera automáticamente los chats que solo están en el sitio web de un proveedor.
 
+## Razonamiento y archivos adjuntos
+
+Abre **Razonamiento** junto al selector de IA. En los modelos compatibles, **Fast** aparece arriba y puede consumir más cuota. Si usas el mismo modelo de Codex, cambiar el nivel o activar y desactivar Fast conserva los permisos del chat.
+
+Usa **+** o arrastra archivos de texto UTF-8 al chat. Con lectura local, Codex y OpenCode admiten hasta **32 MiB por archivo** y **64 MiB por solicitud**. Las copias temporales de archivos grandes están disponibles durante la solicitud. Las demás conexiones admiten hasta **4 MiB** de texto adjunto, según el límite de contexto del modelo.
+
+Haz clic en una miniatura para abrir la foto o el vídeo que analizó la IA. La vista previa requiere que la herramienta confirme la lectura y que el archivo local siga disponible.
+
 ## Skills y subagentes
 
 - **Skills** reúne instrucciones reutilizables. Revisa el origen y los requisitos de cada skill antes de instalarla. Las skills activas están disponibles en los chats compatibles. Para desactivar una, usa la lista **Activas**. Escribe `/` y parte del nombre para solicitar una skill concreta.
@@ -65,6 +73,8 @@ Si aparece **Ver envío**, usa **Actualizar historial** antes de repetir la soli
 
 En **chats locales y copias**, espera a que termine la respuesta y se vacíe la cola. Escribe `/contexto` para consultar el uso del historial y ajustar el límite de compactación automática. El valor predeterminado es **80 %**. El porcentaje indica cuánto espacio ocupa el historial en el envío que prepara la aplicación. El recuento de tokens varía según el modelo.
 
+Cuando la aplicación acorta el historial que envía al modelo, aparece **Conversación optimizada**. Pasa el puntero por el aviso para comparar el tamaño del texto en bytes antes y después de la compactación.
+
 Usa `/compactar` para acortar el contexto anterior en el próximo envío. Los dos últimos turnos se conservan completos y los mensajes permanecen en el historial. Usa `/expandir` para restaurar el contexto y `/contexto` para volver a activar la compactación automática si lo deseas. En la **sesión original** de una conversación sincronizada, Codex o Claude Code gestiona el contexto.
 
 En **Configuración → General → Mientras la IA responde**, la opción **Esperar** mantiene la siguiente solicitud en la cola. Puedes editar o descartar el mensaje antes de que se envíe. **Redirigir** solicita que se interrumpa la tarea en curso y envía el mensaje cuando esta termina. El modo Persistent redirige la tarea sin mostrar la cola. Al interrumpir una tarea, se conserva lo que ya se haya guardado.
@@ -72,7 +82,7 @@ En **Configuración → General → Mientras la IA responde**, la opción **Espe
 ## Datos y permisos
 
 - **Solo lectura** es el punto de partida de las sesiones originales. En OpenCode, **Analizar** respeta los permisos configurados en el cliente. El modo de planificación por sí solo no aísla los procesos.
-- **Acceso total** permite ejecutar comandos, usar la red y modificar o eliminar archivos incluso fuera del proyecto. Confírmalo solo en un chat de confianza. El permiso se conserva al reiniciar en el mismo contexto. Los chats nuevos y las copias empiezan sin esta autorización. Para revocarla, interrumpe la tarea y selecciona un modo más restrictivo junto al botón **+**.
+- **Acceso total** permite ejecutar comandos, usar la red y modificar o eliminar archivos incluso fuera del proyecto. Confírmalo solo en un chat de confianza. El permiso se conserva al reiniciar en el mismo contexto. OpenCode puede conceder acceso total a los chats nuevos si marcaste **Recordar para todos los chats de OpenCode**. Para revocarla, interrumpe la tarea y selecciona un modo más restrictivo junto al botón **+**.
 - El **perfil local** se guarda en `%LOCALAPPDATA%\AI-Universe-Rust`. Los chats y borradores pueden contener datos privados. Cuando usas un servicio externo, este puede recibir tu solicitud, el contexto que elijas, los archivos adjuntos y los resultados de las herramientas. Revisa también las instrucciones de las skills antes de enviar el mensaje.
 - **Exportar** guarda el texto en Markdown para leerlo o en JSON para usarlo en **Proyectos → Importar chat**. Guarda por separado los archivos adjuntos, los archivos del proyecto y los historiales externos. El JSON del chat no sustituye una copia de seguridad completa del perfil.
 
@@ -80,7 +90,7 @@ En **Configuración → General → Mientras la IA responde**, la opción **Espe
 
 Haz clic en el **icono de destellos junto a Cuentas y acceso**. Se abrirá el resumen de la versión instalada incluso sin conexión a internet. Para comprobar si hay una versión nueva, haz clic en **Actualizaciones** en esa ventana.
 
-[![Resumen de las novedades de la versión 2.0.1](v2/novidades.png)](v2/novidades.png)
+[![Novedades de AI Universe](v2/novidades.png)](v2/novidades.png)
 
 ## Atajos de teclado
 

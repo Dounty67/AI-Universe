@@ -8,18 +8,18 @@
 
 [AI Universe](../README.md) / Instalação e atualização &nbsp; · &nbsp; [Guia rápido](guia.md)
 
-# Instalar ou atualizar no Windows x64
+# Como instalar e atualizar o AI Universe no Windows x64
 
 | Situação | Escolha |
 | --- | --- |
-| Primeira instalação | [Instalador 2.0.2](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-Setup-2.0.2.exe) |
-| Prefiro abrir o programa sem instalar atalhos | [Executável 2.0.2](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-2.0.2.exe) |
+| Primeira instalação | [Instalador 2.0.3](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.3/AI-Universe-Setup-2.0.3.exe) |
+| Prefiro abrir o programa sem instalar atalhos | [Executável 2.0.3](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.3/AI-Universe-2.0.3.exe) |
 | Já uso o AI Universe 1.x | [Preservar o perfil anterior](#venho-da-versão-1x) |
 | Já uso a edição Rust | [Consultar atualizações no app](#como-funciona-o-aviso) |
 
 ## Venho da versão 1.x
 
-**A primeira abertura da edição Rust mostra um perfil separado.** A troca do executável preserva a pasta antiga no disco. A versão 2.0.2 não migra automaticamente as conversas, os logins, as configurações nem os backups do GitHub da edição 1.x.
+**A primeira abertura da edição Rust mostra um perfil separado.** A troca do executável preserva a pasta antiga no disco. A versão 2.0.3 não migra automaticamente as conversas, os logins, as configurações nem os backups do GitHub da edição 1.x.
 
 1. Finalize as tarefas em andamento, feche o app e confira se ele saiu da bandeja junto ao relógio.
 2. Pressione `Win+R`, cole `%LOCALAPPDATA%\AI-Universe-Dados` e pressione Enter. Guarde uma cópia dessa pasta em um local privado. Guarde os arquivos dos projetos à parte.
@@ -49,21 +49,21 @@ Com a consulta automática ativa e acesso ao GitHub, o app verifica a versão ce
 
 ## Como conferir o download
 
-Compare o SHA-256 do arquivo baixado com a linha de mesmo nome em [SHA256SUMS.txt](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/SHA256SUMS.txt). Abra o PowerShell na pasta onde salvou o arquivo e execute o comando correspondente.
+Compare o SHA-256 do arquivo baixado com a linha de mesmo nome em [SHA256SUMS.txt](https://github.com/Dounty67/AI-Universe/releases/download/v2.0.3/SHA256SUMS.txt). Abra o PowerShell na pasta onde salvou o arquivo e execute o comando correspondente.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\AI-Universe-Setup-2.0.2.exe"
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\AI-Universe-2.0.2.exe"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\AI-Universe-Setup-2.0.3.exe"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\AI-Universe-2.0.3.exe"
 ```
 
-Se os valores divergirem, descarte o download e volte à [release oficial](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2). O atualizador Rust verifica a assinatura Ed25519 do manifesto, a origem do pacote, o tamanho e o SHA-256. Essa assinatura é específica do atualizador. O Windows pode mostrar o aviso de editor desconhecido ao abrir o EXE.
+Se os valores divergirem, descarte o download e volte à [release oficial](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.3). O atualizador Rust verifica a assinatura Ed25519 do manifesto, a origem do pacote, o tamanho e o SHA-256. Essa assinatura é específica do atualizador. O Windows pode mostrar o aviso de editor desconhecido ao abrir o EXE.
 
 ## Solução de problemas
 
 | O que aconteceu | O que verificar |
 | --- | --- |
 | A janela sumiu ao fechar | Clique no ícone da raposa perto do relógio ou abra o atalho. Para sair de vez, use **Ctrl+Q**. |
-| A janela voltou preta | Confira se está na versão 2.0.2. Se persistir, anote como reabriu a janela e a escala de tela do Windows. |
+| A janela voltou preta | Confira se está na versão 2.0.3. Se persistir, anote como reabriu a janela e a escala de tela do Windows. |
 | A lista de chats está vazia | Confira a edição e o perfil do Windows. Os arquivos da 1.x e os da edição Rust ficam em pastas diferentes. |
 | Não apareceu o aviso | Confira se há versão superior à instalada, se a verificação automática está ativa e se houve adiamento. Na edição Rust, consulte manualmente. |
 | O app não reinicia para instalar | Termine chamadas e tarefas, conclua logins ou operações pendentes e confira a gravação na pasta do EXE. |

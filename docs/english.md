@@ -1,3 +1,7 @@
+# AI Universe · AI desktop app for Windows
+
+AI Universe brings **Codex**, **Claude Code** and **OpenCode** together in a Windows AI desktop app. Resume chats saved on your PC, ask a coding agent to explore a project and review changes file by file. The Rust interface also supports chat with local models.
+
 <div align="center">
   <img src="v2/universo.png" alt="AI Universe" width="100%">
 </div>
@@ -12,44 +16,42 @@
 </p>
 
 <div align="center">
-  <h3>Your AI tools and projects in one window</h3>
-  <p>Automatically sync local <strong>Codex</strong> and <strong>Claude Code</strong> conversations, switch models and review changes file by file.</p>
   <p>
-    <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=Version&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="Version 2.0.2"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.3"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=Version&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="Version 2.0.3"></a>
     <a href="atualizacao-en.md"><img src="https://img.shields.io/badge/Interface-100%25%20Rust-ff91ba?style=for-the-badge&amp;logo=rust&amp;logoColor=ffffff&amp;labelColor=2c213c" height="28" alt="Interface 100% Rust"></a>
     <a href="https://github.com/Dounty67/AI-Universe/releases"><img src="https://img.shields.io/github/downloads/Dounty67/AI-Universe/total?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff&amp;labelColor=2c213c&amp;color=ffae66&amp;label=Downloads&amp;cacheSeconds=300" height="28" alt="Total downloads across all files and releases"></a>
   </p>
   <p>
-    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-Setup-2.0.2.exe"><img src="v2/instalar-en.svg" height="46" alt="Download installer"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.3/AI-Universe-Setup-2.0.3.exe"><img src="v2/instalar-en.svg" height="46" alt="Download installer"></a>
     &nbsp;
-    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-2.0.2.exe"><img src="v2/avulso-en.svg" height="46" alt="Standalone EXE"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.3/AI-Universe-2.0.3.exe"><img src="v2/avulso-en.svg" height="46" alt="Standalone EXE"></a>
     <br>
-    <sub>Windows x64 &nbsp; · &nbsp; 22.2 MiB installer &nbsp; · &nbsp; Free for personal and internal use</sub>
+    <sub>Windows x64 &nbsp; · &nbsp; Free for personal and internal use</sub>
   </p>
 </div>
 
 <p align="center">
   <a href="guia-en.md"><strong>Quick start</strong></a> &nbsp; · &nbsp;
   <a href="atualizacao-en.md"><strong>Installation and updates</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2"><strong>Release notes</strong></a>
+  <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.3"><strong>Release notes</strong></a>
 </p>
 
-## ✨ What’s new in 2.0.2
+## ✨ What’s new in 2.0.3
 
-- Choose Codex models directly in the picker.
-- Open OpenCode previews in the AI Universe browser.
-- See project images opened by OpenCode in the chat.
-- Choose which skills update automatically.
+- Turn on **Fast** in the reasoning menu for supported models. Changing the reasoning level on the same Codex model keeps your access settings.
+- Attach text files of up to **32 MiB each** in Codex and OpenCode.
+- Click a thumbnail to open a photo or video the AI analyzed.
+- See how much less text **automatic context compaction** sends. Your chat history stays intact.
 
 ## 🧭 More in AI Universe
 
-| 🧑‍🤝‍🧑 Up to 200 subagents in one chat | 🔑 Accounts grouped by provider |
+| 🧑‍🤝‍🧑 Subagents for each chat | 🔑 Accounts grouped by provider |
 | :--- | :--- |
 | In **Codex**, use the people icon to set a limit in the original session or a copy. Try “Use 5 subagents to review these modules and summarize their findings.” | In **Accounts & sign-in**, install missing clients with WinGet, add accounts and choose which one to use in Codex, Claude Code or OpenCode. |
 
 The limit controls how many subagents Codex can run at once. Actual concurrency depends on the task, client and service. Each subagent may use additional quota.
 
-## ✨ What's new in 2.0.1
+## 💬 Synced chats and local models
 
 **🔄 Automatic sync with Codex and Claude Code**<br>
 Press `Ctrl+U` to find conversations saved on this PC by **ChatGPT through Codex** and **Claude Code**. New messages show up in **Synced** without another import.
@@ -58,7 +60,7 @@ Press `Ctrl+U` to find conversations saved on this PC by **ChatGPT through Codex
 Reply in the original session or start a copy with recent context. In the copy, try another provider through **OpenCode** or switch to a **local model**. Your original conversation stays intact.
 
 **⚡ Interface and installer written entirely in Rust**<br>
-The installer is **36% smaller** than in version 1.4.1. The download went from **34.4 to 22.1 MiB**. You can launch the app without installing Python, Node.js or Electron.
+You can run AI Universe without installing Python, Node.js or Electron. External agents use their own clients.
 
 **🌐 Five interface languages**<br>
 AI Universe follows your Windows display language. In **[Settings → General → Language](guia-en.md#choose-a-language)**, choose **Português (Brasil)**, **English**, **Español**, **日本語** or **简体中文**.
@@ -121,11 +123,6 @@ AI Universe is free for personal or internal use. Providers may charge for usage
 
 Use the installer to create shortcuts or open the standalone EXE. Both run on Windows x64. The embedded browser loads WebView2 on demand.
 
-| Download | [1.4.1](https://github.com/Dounty67/AI-Universe/releases/tag/v1.4.1) | [2.0.1](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2) |
-| --- | ---: | ---: |
-| Installer | 34.4 MiB | **22.1 MiB** |
-| Standalone EXE | 22.5 MiB | 27.1 MiB |
-
 Click the **sparkle icon** next to **Accounts & sign-in** for release highlights. With automatic checks enabled, the Rust edition shows a notification only when a newer version is available, at most once every 24 hours. [Installation and updates](atualizacao-en.md).
 
 [![Installer preview](v2/instalador.png)](atualizacao-en.md)
@@ -136,6 +133,6 @@ Click the **sparkle icon** next to **Accounts & sign-in** for release highlights
 
 <div align="center">
   <img src="v2/icone.png" width="54" alt="">
-  <p><a href="https://github.com/Dounty67/AI-Universe/issues"><strong>Report an issue</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/SHA256SUMS.txt">Verify downloads</a> &nbsp; · &nbsp; <a href="../LICENSE">License</a> &nbsp; · &nbsp; <a href="AVISOS.txt">Third-party notices</a></p>
+  <p><a href="https://github.com/Dounty67/AI-Universe/issues"><strong>Report an issue</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.3/SHA256SUMS.txt">Verify downloads</a> &nbsp; · &nbsp; <a href="../LICENSE">License</a> &nbsp; · &nbsp; <a href="AVISOS.txt">Third-party notices</a></p>
   <sub>© 2026 Dounty67. All rights reserved.</sub>
 </div>

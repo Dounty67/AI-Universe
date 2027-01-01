@@ -1,3 +1,7 @@
+# AI Universe · Windows 用 AI デスクトップアプリ
+
+AI Universe は **Codex**、**Claude Code**、**OpenCode** をひとつの画面で使える Windows 用 AI アプリです。PC に保存したチャットを再開し、コーディングエージェントにプロジェクトの調査を依頼して、ファイルごとに変更を確認できます。Rust 製の画面でローカルモデルとのチャットも利用できます。
+
 <div align="center">
   <img src="v2/universo.png" alt="AI Universe" width="100%">
 </div>
@@ -12,44 +16,42 @@
 </p>
 
 <div align="center">
-  <h3>AI とプロジェクトをひとつのウィンドウに</h3>
-  <p>この PC に保存された <strong>Codex</strong> と <strong>Claude Code</strong> のチャットを自動同期し、AI を切り替えながらファイルごとに変更を確認できます。</p>
   <p>
-    <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="バージョン 2.0.2"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.3"><img src="https://img.shields.io/github/v/release/Dounty67/AI-Universe?style=for-the-badge&amp;label=%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3&amp;labelColor=2c213c&amp;color=d1a6ff" height="28" alt="バージョン 2.0.3"></a>
     <a href="atualizacao-ja.md"><img src="https://img.shields.io/badge/UI-100%25%20Rust-ff91ba?style=for-the-badge&amp;logo=rust&amp;logoColor=ffffff&amp;labelColor=2c213c" height="28" alt="UI 100% Rust"></a>
     <a href="https://github.com/Dounty67/AI-Universe/releases"><img src="https://img.shields.io/github/downloads/Dounty67/AI-Universe/total?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff&amp;labelColor=2c213c&amp;color=ffae66&amp;label=%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89&amp;cacheSeconds=300" height="28" alt="全バージョンのファイルの合計ダウンロード数"></a>
   </p>
   <p>
-    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-Setup-2.0.2.exe"><img src="v2/instalar-ja.svg" height="46" alt="インストーラー"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.3/AI-Universe-Setup-2.0.3.exe"><img src="v2/instalar-ja.svg" height="46" alt="インストーラー"></a>
     &nbsp;
-    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-2.0.2.exe"><img src="v2/avulso-ja.svg" height="46" alt="単体版 EXE"></a>
+    <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.3/AI-Universe-2.0.3.exe"><img src="v2/avulso-ja.svg" height="46" alt="単体版 EXE"></a>
     <br>
-    <sub>Windows x64 &nbsp; · &nbsp; インストーラー 22.2 MiB &nbsp; · &nbsp; 個人利用・組織内利用は無料</sub>
+    <sub>Windows x64 &nbsp; · &nbsp; 個人利用・組織内利用は無料</sub>
   </p>
 </div>
 
 <p align="center">
   <a href="guia-ja.md"><strong>使い方</strong></a> &nbsp; · &nbsp;
   <a href="atualizacao-ja.md"><strong>インストールと更新</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2"><strong>リリースノート</strong></a>
+  <a href="https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.3"><strong>リリースノート</strong></a>
 </p>
 
-## ✨ バージョン 2.0.2 の新機能
+## ✨ バージョン 2.0.3 の新機能
 
-- 一覧で Codex のモデルを直接選べます。
-- OpenCode のプレビューを AI Universe のブラウザーで開けます。
-- OpenCode がプロジェクトで開いた画像をチャットで確認できます。
-- 自動更新するスキルを選べます。
+- 対応モデルでは推論メニューから **Fast** を選べます。Codex のモデルが同じなら、推論レベルを変えてもアクセス設定は変わりません。
+- Codex と OpenCode ではテキストファイルを **1 件あたり 32 MiB** まで添付できます。
+- AI が確認した写真や動画のサムネイルをクリックして拡大できます。
+- **自動圧縮**で送信するテキストがどれだけ減ったか確認できます。元のチャット履歴はすべて残ります。
 
 ## 🧭 AI Universe のその他の機能
 
-| 🧑‍🤝‍🧑 1 つのチャットで最大 200 のサブエージェント | 🔑 サービスごとのアカウント管理 |
+| 🧑‍🤝‍🧑 チャットごとのサブエージェント | 🔑 サービスごとのアカウント管理 |
 | :--- | :--- |
 | **Codex** の元のセッションでもコピーでも、人物アイコンから上限を設定できます。「5 つのサブエージェントでこれらのモジュールをレビューし、結果をまとめて」と頼んでみてください。 | **アカウントとログイン**で、未導入のクライアントを WinGet でインストールし、アカウントを追加して Codex、Claude Code、OpenCode で使用するものを選べます。 |
 
 上限は Codex が同時に使用できるサブエージェント数です。実際の数はタスク、クライアント、サービスにより異なります。各サブエージェントが追加の利用枠を消費する場合があります。
 
-## ✨ バージョン 2.0.1 の新機能
+## 💬 チャットの同期とローカルモデル
 
 **🔄 Codex と Claude Code との自動同期**<br>
 `Ctrl+U` を押すと、この PC に保存されている **Codex 経由の ChatGPT** と **Claude Code** のチャットを検索できます。新しいメッセージは「**同期済み**」に表示されるので、履歴をインポートし直す必要はありません。
@@ -58,7 +60,7 @@
 元のセッションで返信するか、直近のやり取りを含むコピーを作成できます。コピーでは、**OpenCode** 経由で別のプロバイダーを試したり、**ローカルモデル**を選んだりできます。元のチャットはそのまま残ります。
 
 **⚡ インターフェースとインストーラーをすべて Rust で実装**<br>
-インストーラーのサイズはバージョン 1.4.1 と比べて **36% 小さくなり**、ダウンロード容量は **34.4 MiB から 22.1 MiB** になりました。Python、Node.js、Electron をインストールせずにアプリを起動できます。
+AI Universe の起動には Python、Node.js、Electron のインストールは不要です。外部エージェントには各サービスのクライアントを使用します。
 
 **🌐 5 言語に対応**<br>
 AI Universe は Windows の表示言語に合わせて起動します。「**[設定 → 一般 → 言語](guia-ja.md#言語を選ぶ)**」で **Português (Brasil)**、**English**、**Español**、**日本語**、**简体中文** から選べます。
@@ -121,11 +123,6 @@ AI Universe は Windows の表示言語に合わせて起動します。「**[�
 
 ショートカットを作成する場合はインストーラーを使います。単体の EXE ファイルを直接開くこともできます。どちらも Windows x64 用です。内蔵ブラウザーは必要に応じて WebView2 を使用します。
 
-| ダウンロードサイズ | [1.4.1](https://github.com/Dounty67/AI-Universe/releases/tag/v1.4.1) | [2.0.1](https://github.com/Dounty67/AI-Universe/releases/tag/v2.0.2) |
-| --- | ---: | ---: |
-| インストーラー | 34.4 MiB | **22.1 MiB** |
-| 単体の実行ファイル | 22.5 MiB | 27.1 MiB |
-
 「**アカウントとログイン**」の横にある**星形のアイコン**をクリックすると、新機能を確認できます。自動チェックを有効にすると、Rust 版では新しいバージョンがある場合に限り、24 時間に最大 1 回通知が表示されます。[インストールと更新の手順を見る](atualizacao-ja.md)
 
 [![インストーラーのプレビュー](v2/instalador.png)](atualizacao-ja.md)
@@ -136,6 +133,6 @@ AI Universe は Windows の表示言語に合わせて起動します。「**[�
 
 <div align="center">
   <img src="v2/icone.png" width="54" alt="">
-  <p><a href="https://github.com/Dounty67/AI-Universe/issues"><strong>問題を報告する</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/SHA256SUMS.txt">ダウンロードの検証</a> &nbsp; · &nbsp; <a href="../LICENSE">ライセンス</a> &nbsp; · &nbsp; <a href="AVISOS.txt">第三者に関する通知</a></p>
+  <p><a href="https://github.com/Dounty67/AI-Universe/issues"><strong>問題を報告する</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Dounty67/AI-Universe/releases/download/v2.0.3/SHA256SUMS.txt">ダウンロードの検証</a> &nbsp; · &nbsp; <a href="../LICENSE">ライセンス</a> &nbsp; · &nbsp; <a href="AVISOS.txt">第三者に関する通知</a></p>
   <sub>© 2026 Dounty67. All rights reserved.</sub>
 </div>

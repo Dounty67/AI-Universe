@@ -8,7 +8,7 @@
 
 [AI Universe](english.md) / Quick start &nbsp; · &nbsp; [Installation and updates](atualizacao-en.md)
 
-# From your first request to reviewing changes
+# AI Universe for Windows user guide
 
 ## Choose a language
 
@@ -55,6 +55,14 @@ The comparison can include changes made by other tools while the agent was runni
 
 If you see **Check delivery**, click **Refresh history** before resending. The original client may have saved a reply even if the connection dropped. Local sync can't retrieve chats stored only on a provider's website.
 
+## Reasoning and attachments
+
+Open **Reasoning** next to the model picker. Supported models show **Fast** at the top. It can use more of your quota. In Codex, changing the reasoning level or toggling Fast on the same model keeps the chat’s access settings.
+
+Use **+** or drag UTF-8 text files into the chat. With local file access, Codex and OpenCode support up to **32 MiB per file** and **64 MiB per request**. Temporary copies of large files are available during the request. Other connections accept up to **4 MiB** of attached text, subject to the model’s context limit.
+
+Click a thumbnail to open a photo or video the AI analyzed. To show a preview, the app needs confirmation that the tool read the media and access to the local file.
+
 ## Skills and subagents
 
 - **Skills** contains reusable instructions. Review the source and requirements before installing a skill. Enabled skills work across compatible chats. Turn them off under **Enabled**. Type `/` and part of a name to request a specific skill.
@@ -65,6 +73,8 @@ If you see **Check delivery**, click **Refresh history** before resending. The o
 
 For **local chats and copies**, wait until the response finishes and the queue is empty. Type `/context` to see how much history the app plans to send and adjust the automatic compaction threshold. The default is **80%**. The app measures the space used by the outgoing history. Model token counts can differ.
 
+When the app shortens the history sent to the model, you’ll see **Conversation optimized**. Hover over the notice to compare the text size in bytes before and after compaction.
+
 Use `/compact` to shorten older context for the next request. The last two exchanges stay intact and your messages remain in the chat. Use `/expand` to restore the context. You can turn automatic compaction back on with `/context`. In an **original session**, Codex or Claude Code manages the context.
 
 Under **Settings → General → While the AI is responding**, **Wait** queues the next request. You can edit or discard it before it goes out. **Redirect** requests an interruption and sends the new message after the previous task stops. Persistent mode redirects without showing the queue. Stopping a task leaves changes already saved on disk.
@@ -72,7 +82,7 @@ Under **Settings → General → While the AI is responding**, **Wait** queues t
 ## Data and permissions
 
 - Original sessions start with **Read only**. In OpenCode, **Analyze** follows the client's permissions. Planning mode alone doesn't isolate processes.
-- **Full access** lets an agent run commands, use the network, and change or delete files even outside the project. Only authorize trusted conversations. The choice persists when you reopen the same chat in the same context. New chats and copies start without that permission. To revoke it, stop the task and choose a more restrictive mode next to **+**.
+- **Full access** lets an agent run commands, use the network, and change or delete files even outside the project. Only authorize trusted conversations. The choice persists when you reopen the same chat in the same context. OpenCode can grant full access in new chats if you selected **Remember for all OpenCode chats**. To revoke it, stop the task and choose a more restrictive mode next to **+**.
 - Your profile lives in `%LOCALAPPDATA%\AI-Universe-Rust`. Chats and drafts may contain private data. When you use an external service, it can receive prompts, selected context, attachments and tool results. Check skill instructions before sending as well.
 - Use **Export** to save a readable Markdown file or a JSON file for **Projects → Import chat**. Back up attachments, project files and external histories separately. A chat export doesn't include the entire profile.
 
@@ -80,7 +90,7 @@ Under **Settings → General → While the AI is responding**, **Wait** queues t
 
 Click the **sparkle icon next to Accounts & sign-in**. It opens the highlights for the installed version, even offline. Click **Updates** in that window to check for a newer version.
 
-[![Version 2.0.1 highlights](v2/novidades.png)](v2/novidades.png)
+[![What’s new in AI Universe](v2/novidades.png)](v2/novidades.png)
 
 ## Keyboard shortcuts
 

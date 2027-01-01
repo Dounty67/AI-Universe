@@ -1,16 +1,17 @@
 {
-  "versao": "2.0.2",
-  "titulo": "AI Universe 2.0.2",
-  "data": "31/12/2026",
+  "versao": "2.0.3",
+  "titulo": "AI Universe 2.0.3",
+  "data": "01/01/2027",
   "novidades": [
-    "Escolha modelos do Codex direto no seletor.",
-    "Abra prévias do OpenCode no navegador do AI Universe.",
-    "Veja no chat as imagens que o OpenCode abriu no projeto.",
-    "Escolha quais skills podem se atualizar sozinhas."
+    "Ative Fast em Raciocínio nos modelos compatíveis.",
+    "No mesmo modelo do Codex, mudar o nível mantém o acesso.",
+    "Anexe textos de até 32 MiB por arquivo no Codex e no OpenCode.",
+    "Veja prévias das fotos e dos vídeos que a IA analisou.",
+    "O chat mostra quanto texto a compactação poupou."
   ],
-  "download": "https://github.com/Dounty67/AI-Universe/releases/download/v2.0.2/AI-Universe-2.0.2.exe",
-  "sha256": "2c48aedf7cbcb0c8c37f62da50f4b663851a0b441cac42332d20e897e9764ac5",
-  "tamanho": 28678656,
+  "download": "https://github.com/Dounty67/AI-Universe/releases/download/v2.0.3/AI-Universe-2.0.3.exe",
+  "sha256": "1ec2b2604e5ed8f9f80d4eed9c5a41d7e5b990a4717c8ed542344caf7a1b319f",
+  "tamanho": 28882944,
   "edicao": "rust-windows-x64",
-  "assinatura": "2E736867B2483680D3A2DC8DCCD845ABAE48876AC85FC5E334526DEB45D40161900623B492AACCAD3D52D4B42DAC32D4DA92FD0D8ECEB55E2564CCCB4BBFAE09"
+  "assinatura": "0E631558AFED53B896BFD2E8949737DA2E2B0E070508C603B658F8E9EBCE78A1C61F1093559F5046150B41AF9B1F77C780BC4DF456B58901F2612C0B21E67304"
 }
